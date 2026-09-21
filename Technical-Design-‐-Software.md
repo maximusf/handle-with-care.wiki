@@ -6,19 +6,6 @@
 # Executable Platforms
 The game will be released as a Windows Executable
 # Scenes State Diagram
-<html>
-<body>
-<!--StartFragment--><br class="Apple-interchange-newline">
-Scene01
---
-Objectives | Will provide the player with a way to start the game, view settings, and exit.
-Outgoing Transitions | TO Level01 WHEN Player presses “Start” Button.TO Settings WHEN Player Presses “Settings” Button.TO Exit WHEN Player presses “Quit” Button.
-Game Objects | Main Menu ManagerCanvasMain Camera
-Comments | N/A
-
-<br class="Apple-interchange-newline"><!--EndFragment-->
-</body>
-</html>
 # Scene List
 ## Main Menu
 ## Level 01
