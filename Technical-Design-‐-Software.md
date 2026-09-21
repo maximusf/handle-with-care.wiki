@@ -7,7 +7,10 @@
 The game will be released as a Windows Executable
 # Scenes State Diagram
 # Scene List
-## Main Menu
+## Main Menu - Scene 00
+**Objective** * Provides the player a way to start, pause, and exit the game
+              * Allows the player to view settings.
+**Outgoing Transitions** - To 
 ## Level 01
 # Level Designs
 ## Level 01
