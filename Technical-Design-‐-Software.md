@@ -86,6 +86,17 @@ The game will be released as a Windows Executable
 
 
 
-# Component List
+# Component/Node List
+
+| **AnimatedSprite2D** | **Node** |
+|---|---|
+| **Description** | - Responsible for handling our animations for Game Objects |
+| **Comments** | Provided by Godot |
+
+| **CollisionShape2D** | **Node** |
+|---|---|
+| **Description** | - Defines the character's collision boundaries and allows it to interact with other objects and the environment. |
+| **Comments** | Provided by Godot |
+
 # Art List
 # Audio Assets
