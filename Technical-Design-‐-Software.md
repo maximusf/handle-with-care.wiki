@@ -1,5 +1,5 @@
 # Game Engine
-* Godot
+* **Godot** - We are using Godot because it provides the tools and features we need to develop our game effectively. Its simple interface and powerful game development tools allow our team to work efficiently and bring our project to life.
 # Other Software / Tools
 * Git / GitHub
 Host and manage game files to centralize workflow
