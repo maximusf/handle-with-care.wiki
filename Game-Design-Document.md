@@ -1,7 +1,6 @@
 # Overview
 
-Parcel Runner: You are a deliver guy for <not amazon> and you pride yourself in speedy delivery of packages without them taking too much damage on the way.
- Objective: deliver the package while taking as little damage as possible and being fast. The less damage the package took + the less time it took to deliver = the higher the score Challenge: avoid all obstacles and enemies on the way to delivery. Also, deliver them as fast as possible. Player: Metroidvania type movement: Dash/sprint/hook/double jump/ wall jump. The only weapon you have is the package itself.
+Handle with care: You are a delivery guy for <Not Amazon> and you pride yourself in doing as little as possible in your delivery job. They definitely do not pay you enough to care anymore. Recently you came up with a new challenge for yourself: kick the packages until the delivery is completed. Though you must kick the package as little as possible, so you don’t get a bad review or do too much for the mega corporation!
 
 # Detailed Features and Mechanics
 
