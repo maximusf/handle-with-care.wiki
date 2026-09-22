@@ -79,8 +79,8 @@ The game will be released as a Windows Executable
 | **Associated Game Objects** | - Package <br> - Level_Manager <br> - Hazard|
 | **Comments** | - This player will be used in all Level Scenes  |
 
-## Packages (Prefab)
-| **Packages** | **Game Object** |
+## Package (Prefab)
+| **Package** | **Game Object** |
 |---|---|
 | **Group** | - packages  |
 | **Required Nodes/Components** | - RigidBody2D (Root Node) <br> - AnimatedSprite2D <br> - CollisionShape2D(To Collide with physics) |
@@ -91,9 +91,9 @@ The game will be released as a Windows Executable
 | **Delivery_Zone** | **Game Object** |
 |---|---|
 | **Group** | - Delivery_Zone  |
-| **Required Nodes/Components** | - Area2D (Root Node) <br> - Label <br> - ColorRect |
-| **Associated Game Objects** | - Packages |
-| **Comments** | - Where the player will kick the packages |
+| **Required Nodes/Components** | - Area2D (Root Node) <br> - CollisionShape2D <br> - Label <br> - Sprite2D |
+| **Associated Game Objects** | - Packages <br> - Level_Manager |
+| **Comments** | - The location where the packages will be delivered <br> - The Label will display how many packages are required in the zone|
 
 ## Hazard (Prefab)
 | **Hazard** | **Game Object** |
@@ -103,13 +103,21 @@ The game will be released as a Windows Executable
 | **Associated Game Objects** | "Fill in"|
 | **Comments** | "Fill in" |
 
+## Level_Manager
+| **Level_Manager** | **Game Object** |
+|---|---|
+| **Group** | - Levels  |
+| **Required Nodes/Components** | - Node (Root Node) <br> - Level_0# (The current Level) <br> - User_Interface <br> - Camera2D|
+| **Associated Game Objects** | N/A |
+| **Comments** | - This is the main node that everything will be played on - Will handle the swapping of Levels <br> - Will handle the camera movement <br> - Will handle the UI |
+
 ## User_Interface
 | **User_Interface** | **Game Object** |
 |---|---|
 | **Group** | - N/A |
 | **Required Nodes/Components** | - CanvasLayer (Root Node) <br> - Main_Menu (GO) <br> - Settings_Menu (GO) <br> - Win_Menu (GO) <br> - Lose_Menu (GO) <br> - HUD (GO) |
 | **Associated Game Objects** | - Level_Manager |
-| **Comments** | - This will contain all User Interfaces like the menus |
+| **Comments** | - This will contain all User Interfaces of the game, like the menus |
 
 ## Main_Menu
 | **Main_Menu** | **Game Object** |
@@ -151,19 +159,12 @@ The game will be released as a Windows Executable
 | **Associated Game Objects** | - Level_Manager |
 | **Comments** | - This will be the HUD displaying the level objectives as well as the kicking meters |
 
-## Level_Manager
-| **Level_Manager** | **Game Object** |
-|---|---|
-| **Group** | - Levels  |
-| **Required Nodes/Components** | - Node (Root Node) <br> - Level_0# (The current Level) <br> - User_Interface <br> - Camera2D|
-| **Associated Game Objects** | N/A |
-| **Comments** | - Will handle the swapping of Levels <br> - Will handle the camera movement <br> - Will handle the UI |
 
 ## Level 01
 | **Level 01** | **Game Object** |
 |---|---|
 | **Group** | - Levels  |
-| **Required Nodes/Components** | - Player (GO) <br> - Package (GO) <br> - Delivery_Zone (GO) <br> - Hazard (GO) <br> - TileMap / TileMapLayer |
+| **Required Nodes/Components** | - Node2D (Root Node) <br> - Player (GO) <br> - Package (GO) <br> - Delivery_Zone (GO) <br> - Hazard (GO) <br> - TileMap / TileMapLayer |
 | **Associated Game Objects** | - Level_Manager |
 | **Comments** | - Levels get increasingly difficult as the level increases <br> - Move on to next level when all packages delivered |
 
@@ -171,7 +172,7 @@ The game will be released as a Windows Executable
 | **Level 02** | **Game Object** |
 |---|---|
 | **Group** | - Levels  |
-| **Required Nodes/Components** | - Player (GO) <br> - Package (GO) <br> - Delivery_Zone (GO) <br> - Hazard (GO) <br> - TileMap / TileMapLayer |
+| **Required Nodes/Components** | - Node2D (Root Node) <br> - Player (GO) <br> - Package (GO) <br> - Delivery_Zone (GO) <br> - Hazard (GO) <br> - TileMap / TileMapLayer |
 | **Associated Game Objects** | - Level_Manager |
 | **Comments** | - Levels get increasingly difficult as the level increases <br> - Move on to next level when all packages delivered |
 
@@ -179,7 +180,7 @@ The game will be released as a Windows Executable
 | **Level 03** | **Game Object** |
 |---|---|
 | **Group** | - Levels  |
-| **Required Nodes/Components** | - Player (GO) <br> - Package (GO) <br> - Delivery_Zone (GO) <br> - Hazard (GO) <br> - TileMap / TileMapLayer |
+| **Required Nodes/Components** | - Node2D (Root Node) <br> - Player (GO) <br> - Package (GO) <br> - Delivery_Zone (GO) <br> - Hazard (GO) <br> - TileMap / TileMapLayer |
 | **Associated Game Objects** | - Level_Manager |
 | **Comments** | - Levels get increasingly difficult as the level increases <br> - Move on to next level when all packages delivered |
 
@@ -187,7 +188,7 @@ The game will be released as a Windows Executable
 | **Level 04** | **Game Object** |
 |---|---|
 | **Group** | - Levels  |
-| **Required Nodes/Components** | - Player (GO) <br> - Package (GO) <br> - Delivery_Zone (GO) <br> - Hazard (GO) <br> - TileMap / TileMapLayer |
+| **Required Nodes/Components** | - Node2D (Root Node) <br> - Player (GO) <br> - Package (GO) <br> - Delivery_Zone (GO) <br> - Hazard (GO) <br> - TileMap / TileMapLayer |
 | **Associated Game Objects** | - Level_Manager |
 | **Comments** | - Final Level|
 
