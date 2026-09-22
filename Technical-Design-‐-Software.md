@@ -77,12 +77,12 @@ The game will be released as a Windows Executable
 ## Level 01
 # Game Objects / Component Diagrams
 # Game Object List
-## Player (Prefab?)
+## Player (Prefab)
 | **Player** | **Game Object** |
 |---|---|
 | **Tags** | - Player  |
-| **Required Components** | - AnimatedSprite2D <br> - CollisionShape2D(To Collide with physics) <br> - Area2D - With CollisionShape2D(To Detect packages)|
-| **Associated Game Objects** | - Package <br> - Level Manager <br> - Camera(We should just put the camera in the Level Manager) <br> - Hazard|
+| **Required Components** | - CharacterBody2D(This is the Player GO) <br> - AnimatedSprite2D <br> - CollisionShape2D(To Collide with physics) <br> - Area2D - With CollisionShape2D(To Detect packages)|
+| **Associated Game Objects** | - Package <br> - Level Manager <br> - Hazard|
 | **Comments** | This player will be used in all Level Scenes  |
 
 ## Packages (Prefab)
@@ -90,13 +90,13 @@ The game will be released as a Windows Executable
 |---|---|
 | **Tags** | - packages  |
 | **Required Components** | - AnimatedSprite2D <br> - CollisionShape2D(To Collide with physics) |
-| **Associated Game Objects** | - Player <br> - Level Manager <br> - Camera(We should just put the camera in the Level Manager) <br> - Hazard|
+| **Associated Game Objects** | - Player <br> - Level Manager <br> - Hazard|
 | **Comments** | There will be many types of packages? |
 
 
 
 
-# Component/Node List
+# Node/Component List
 
 | **AnimatedSprite2D** | **Node** |
 |---|---|
@@ -105,8 +105,35 @@ The game will be released as a Windows Executable
 
 | **CollisionShape2D** | **Node** |
 |---|---|
-| **Description** | - Defines the character's collision boundaries and allows it to interact with other objects and the environment. |
+| **Description** | - Defines the character's collision boundaries and allows it to interact with other objects and the environment with engine physics |
 | **Comments** | Provided by Godot |
+
+| **Area2D** | **Node** |
+|---|---|
+| **Description** | - Will be used to detect physics bodies entering or exiting. <br> - When the package is in kicking range <br> - When the package is in the delivery zone |
+| **Comments** | Provided by Godot |
+
+| **Camera2D** | **Node** |
+|---|---|
+| **Description** | - Allows the player to view the game by following game objects in the scene <br> - Camera will follow the Player Game Object <br> - When Player kicks a package, while the package is in the air the camera will follow the package <br> - When package touches the ground, the camera will smoothly go back to following the player |
+| **Comments** | Provided by Godot |
+
+| **TileMap / TileMapLayer** | **Node** |
+|---|---|
+| **Description** | - Will be used to draw the levels |
+| **Comments** | Provided by Godot |
+
+| **CharacterBody2D** | **Node** |
+|---|---|
+| **Description** | - Will be used as the root node for the Player Game Object |
+| **Comments** | Provided by Godot |
+
+| **RigidBody2D** | **Node** |
+|---|---|
+| **Description** | - Will be used as the root node for the Package Game Object |
+| **Comments** | Provided by Godot |
+
+
 
 # Art List
 # Audio Assets
