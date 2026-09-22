@@ -12,9 +12,8 @@ The game will be released as a Windows Executable
 ## Main Menu - Scene 00
 | **Main Menu - Scene 00** | **Descriptions** |
 |---|---|
-| **Objective** | - Provides the **player** a way to start, pause, and exit the game <br>- Allows the player to view settings <br> - Allows the player to select an unlocked Level|
+| **Objective** | - Provides the **player** a way to start and exit the game <br>- Allows the player to view settings|
 | **Outgoing Transitions** | - TO Level 01 WHEN Player presses "Start" button <br>- TO Settings WHEN Player presses "Settings" button <br>- TO Exit WHEN Player presses "Exit" button|
-| **Game Objects** | - Main Menu Manager <br> - Canvas <br> - Camera |
 | **Comments** | This is the first scene the player should see when entering the game |
 
 ## Level 01 Tutorial - Scene 01
@@ -22,7 +21,6 @@ The game will be released as a Windows Executable
 |---|---|
 | **Objective** | - Tutorial level to teach controls and game mechanics <br> - **Player** will need to deliver the various different **packages** without losing/breaking them <br> - **Player** has optional mission objectives Ex. "Deliver packages in under 5 minutes"|
 | **Outgoing Transitions** | - TO Level 02 WHEN Player delivers all **packages** <br> - To Lose Menu WHEN Player breaks all **packages**|
-| **Game Objects** | - Player <br> - Packages <br> - Canvas <br> - Camera <br> - Delivery_Zone <br> - Level Manager <br> - Hazards(TBD)|
 | **Comments** | This scene will be similar to a Tutorial Level. It will teach the player the basic kicking mechanics and introduce the first types of packages |
 
 ## Level 02 - Scene 02
@@ -30,7 +28,6 @@ The game will be released as a Windows Executable
 |---|---|
 | **Objective** | - **Player** will need to deliver the various different **packages** without losing/breaking them <br> - **Player** has optional mission objectives Ex. "Deliver packages in under 5 minutes"|
 | **Outgoing Transitions** | - TO Level 03 WHEN Player delivers all **packages**  <br> - To Lose Menu WHEN Player breaks all **packages**|
-| **Game Objects** | - Player <br> - Packages <br> - Canvas <br> - Camera <br> - Delivery_Zone <br> - Level Manager <br> - Hazards(TBD)|
 | **Comments** | Introduce new "Types" of packages and hazards |
 
 ## Level 03 - Scene 03
@@ -38,7 +35,6 @@ The game will be released as a Windows Executable
 |---|---|
 | **Objective** | - **Player** will need to deliver the various different **packages** without losing/breaking them <br> - **Player** has optional mission objectives Ex. "Deliver packages in under 5 minutes"|
 | **Outgoing Transitions** | - TO Level 04 WHEN Player delivers all **packages** <br> - To Lose Menu WHEN Player breaks all **packages** | 
-| **Game Objects** | - Player <br> - Packages <br> - Canvas <br> - Camera <br> - Delivery_Zone <br> - Level Manager <br> - Hazards(TBD)|
 | **Comments** | N/A |
 
 ## Level 04 Final Level - Scene 04
@@ -46,23 +42,20 @@ The game will be released as a Windows Executable
 |---|---|
 | **Objective** | - **Player** will need to deliver the various different **packages** without losing/breaking them <br> - **Player** has optional mission objectives Ex. "Deliver packages in under 5 minutes"|
 | **Outgoing Transitions** | - TO Win Menu WHEN Player delivers all **packages** <br> - To Lose Menu WHEN Player breaks all **packages**| 
-| **Game Objects** | - Player <br> - Packages <br> - Canvas <br> - Camera <br> - Delivery_Zone <br> - Level Manager <br> - Hazards(TBD)|
 | **Comments** | N/A |
 
 ## Lose Menu - Scene 05
 | **Lose Menu - Scene 05** | **Descriptions** |
 |---|---|
 | **Objective** | - Displays the player with a "Failed Delivery" message and provide the statistics of the players run  |
-| **Outgoing Transitions** | - TO Main Menu WHEN Player presses "Back" button <br> - TO Level 01 WHEN Player presses "Restart" button|
-| **Game Objects** | - Lose Menu Manager <br> - Canvas <br> - Camera |
+| **Outgoing Transitions** | - TO Main Menu WHEN Player presses "Back" button|
 | **Comments** | N/A |
 
 ## Win Menu - Scene 06
 | **Win Menu - Scene 06** | **Descriptions** |
 |---|---|
 | **Objective** | - Displays the player with a "Successful Delivery" message and provide the statistics of the players run  |
-| **Outgoing Transitions** | - TO Main Menu WHEN Player presses "Back" button <br> - TO Level 01 WHEN Player presses "Restart" button|
-| **Game Objects** | - Win Menu Manager <br> - Canvas <br> - Camera |
+| **Outgoing Transitions** | - TO Main Menu WHEN Player presses "Back" button |
 | **Comments** | N/A |
 
 ## Settings - Scene 07
@@ -70,7 +63,6 @@ The game will be released as a Windows Executable
 |---|---|
 | **Objective** | - Allows the Player to change settings like volume <br> - Allows the Player to see the game controls |
 | **Outgoing Transitions** | - TO Main Menu WHEN Player presses "Back" button|
-| **Game Objects** | - Settings Manager <br> - Canvas <br> - Camera |
 | **Comments** | N/A |
 
 # Level Designs
@@ -83,23 +75,23 @@ The game will be released as a Windows Executable
 | **Player** | **Game Object** |
 |---|---|
 | **Group** | - Player  |
-| **Required Nodes/Components** | - CharacterBody2D (This is the Player GO) <br> - AnimatedSprite2D <br> - CollisionShape2D (To Collide with physics) <br> - Area2D (To Detect packages)|
-| **Associated Game Objects** | - Package <br> - Level Manager <br> - Hazard|
+| **Required Nodes/Components** | - CharacterBody2D (Root Node) <br> - AnimatedSprite2D <br> - CollisionShape2D (To Collide with physics) <br> - Area2D (To Detect packages)|
+| **Associated Game Objects** | - Package <br> - Level_Manager <br> - Hazard|
 | **Comments** | - This player will be used in all Level Scenes  |
 
 ## Packages (Prefab)
 | **Packages** | **Game Object** |
 |---|---|
 | **Group** | - packages  |
-| **Required Nodes/Components** | - RigidBody2D (This is the Packages GO) <br> - AnimatedSprite2D <br> - CollisionShape2D(To Collide with physics) |
-| **Associated Game Objects** | - Player <br> - Level Manager <br> - Hazard|
+| **Required Nodes/Components** | - RigidBody2D (Root Node) <br> - AnimatedSprite2D <br> - CollisionShape2D(To Collide with physics) |
+| **Associated Game Objects** | - Player <br> - Level_Manager <br> - Hazard|
 | **Comments** | - There will be many types of packages |
 
 ## Delivery_Zone (Prefab)
 | **Delivery_Zone** | **Game Object** |
 |---|---|
 | **Group** | - Delivery_Zone  |
-| **Required Nodes/Components** | - Label <br> - ColorRect |
+| **Required Nodes/Components** | - Area2D (Root Node) <br> - Label <br> - ColorRect |
 | **Associated Game Objects** | - Packages |
 | **Comments** | - Where the player will kick the packages |
 
@@ -111,11 +103,51 @@ The game will be released as a Windows Executable
 | **Associated Game Objects** | "Fill in"|
 | **Comments** | "Fill in" |
 
-## HUD (Prefab)
+## User_Interface
+| **User_Interface** | **Game Object** |
+|---|---|
+| **Group** | - N/A |
+| **Required Nodes/Components** | - CanvasLayer (Root Node) <br> - Main_Menu (GO) <br> - Settings_Menu (GO) <br> - Win_Menu (GO) <br> - Lose_Menu (GO) <br> - HUD (GO) |
+| **Associated Game Objects** | - Level_Manager |
+| **Comments** | - This will contain all User Interfaces like the menus |
+
+## Main_Menu
+| **Main_Menu** | **Game Object** |
+|---|---|
+| **Group** | - UI |
+| **Required Nodes/Components** | - Control (Root Node) <br> - Button <br> - Label |
+| **Associated Game Objects** | - Level_Manager |
+| **Comments** | - This will be the UI that displays a Play Button, Settings Button, and Exit Button |
+
+## Settings_Menu
+| **Settings_Menu** | **Game Object** |
+|---|---|
+| **Group** | - UI |
+| **Required Nodes/Components** | - Control (Root Node) <br> - Button <br> - Label |
+| **Associated Game Objects** | - Level_Manager |
+| **Comments** | - This will be the UI that displays game controls <br> - Allows the user to change the volume for sounds <br> - Has a back button to return to Main_Menu |
+
+## Win_Menu
+| ** Win_Menu** | **Game Object** |
+|---|---|
+| **Group** | - UI |
+| **Required Nodes/Components** | - Control (Root Node) <br> - Button <br> - Label |
+| **Associated Game Objects** | - Level_Manager |
+| **Comments** | - This will be the UI that displays a win screen <br> - Shows the stats of the Player <br> - Has a back button to return to Main_Menu |
+
+## Lose_Menu
+| ** Lose_Menu** | **Game Object** |
+|---|---|
+| **Group** | - UI |
+| **Required Nodes/Components** | - Control (Root Node) <br> - Button <br> - Label |
+| **Associated Game Objects** | - Level_Manager |
+| **Comments** | - This will be the UI that displays a lose screen <br> - Shows the stats of the Player <br> - Has a back button to return to Main_Menu |
+
+## HUD
 | **HUD** | **Game Object** |
 |---|---|
 | **Group** | - UI |
-| **Required Nodes/Components** | - CanvasLayer <br> - Label <br> - TextureProgressBar |
+| **Required Nodes/Components** | - Control (Root Node) <br> - Label <br> - TextureProgressBar |
 | **Associated Game Objects** | - Level_Manager |
 | **Comments** | - This will be the HUD displaying the level objectives as well as the kicking meters |
 
@@ -123,9 +155,9 @@ The game will be released as a Windows Executable
 | **Level_Manager** | **Game Object** |
 |---|---|
 | **Group** | - Levels  |
-| **Required Nodes/Components** | - Node <br> - Level_0# (The current Level) <br> - HUD <br> - Camera2D|
-| **Associated Game Objects** | - Main Menu |
-| **Comments** | - Will handle the swapping of Levels <br> - Will handle the camera movement <br> - Will handle the HUD |
+| **Required Nodes/Components** | - Node (Root Node) <br> - Level_0# (The current Level) <br> - User_Interface <br> - Camera2D|
+| **Associated Game Objects** | N/A |
+| **Comments** | - Will handle the swapping of Levels <br> - Will handle the camera movement <br> - Will handle the UI |
 
 ## Level 01
 | **Level 01** | **Game Object** |
