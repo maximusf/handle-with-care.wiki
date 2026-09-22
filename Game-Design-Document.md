@@ -20,6 +20,9 @@ The game will feature a tutorial level and 3 regular levels. Each level will fea
 ### Hazards 
 The player must avoid kicking the packages into hazards to deliver them "safely". The hazards to avoid include spikes, puddles, and lazers.
 
+### Delivery Truck
+The truck will be where the player gets all the deliveries. When a package is completely destroyed another package will respawn but at a penalty to the delivery performance. 
+
 ### Delivery Zone
 The delivery zone is the destination for the packages. As long as all the packages are within the zone the delivery will be marked as completed.
 
