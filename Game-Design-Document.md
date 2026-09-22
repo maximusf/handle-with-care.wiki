@@ -6,7 +6,7 @@ Handle with care is 2D side scroller golf-like game. You are a delivery guy for 
 
 ## Interactions and Rules
 ### Movement 
-The player can move left, right and jump. The player will have basic movement as they move around the package to kick it. The package's movement will vary based on direction the player chooses it to go and how long the player presses the kick button. The package will not move far if not pressed for long enough and far if held for a long time. The player will have to avoid kicking the packages into hazards to reach the delivery zone. Both the player and the packages will be affected by gravity. 
+The player can move left, right and jump. The player will have basic movement as they move around the package to kick it. The package's movement will vary based on direction the player chooses it to go and how long the player presses the kick button. The package will not move far if not pressed for long enough and far if held for a long time. Both the player and the packages will be affected by gravity. 
 
 ### Player's Kick
 The player will be able to set up a kick next to the package based on the direction they are facing. When the player holds down the kick button the power of the kick will cycle from the weakest to the hardest kick. The player will be able to cancel the kick if they desire a better angle. 
