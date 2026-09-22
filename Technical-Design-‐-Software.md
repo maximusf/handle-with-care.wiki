@@ -6,6 +6,8 @@
 # Executable Platforms
 The game will be released as a Windows Executable
 # Scenes State Diagram
+<div align="center"><img width="767" height="490" alt="Scene State Diagram" src="https://github.com/user-attachments/assets/9764c6b6-c091-4954-bbd0-dc634fe433c5" /></div>
+
 # Scene List
 ## Main Menu - Scene 00
 | **Main Menu - Scene 00** | **Descriptions** |
@@ -15,11 +17,11 @@ The game will be released as a Windows Executable
 | **Game Objects** | - Main Menu Manager <br> - Canvas <br> - Camera |
 | **Comments** | This is the first scene the player should see when entering the game |
 
-## Level 01 - Scene 01
-| **Level 01 - Scene 01** | **Descriptions** |
+## Level 01 Tutorial - Scene 01
+| **Level 01 Tutorial - Scene 01** | **Descriptions** |
 |---|---|
-| **Objective** | - **Player** will need to deliver the various different **packages** without losing/breaking them <br> - **Player** has optional mission objectives Ex. "Deliver packages in under 5 minutes"|
-| **Outgoing Transitions** | - TO Level 02 WHEN Player delivers all **packages** |
+| **Objective** | - Tutorial level to teach controls and game mechanics <br> - **Player** will need to deliver the various different **packages** without losing/breaking them <br> - **Player** has optional mission objectives Ex. "Deliver packages in under 5 minutes"|
+| **Outgoing Transitions** | - TO Level 02 WHEN Player delivers all **packages** <br> - To Lose Menu WHEN Player breaks all **packages**|
 | **Game Objects** | - Player <br> - Packages <br> - Canvas <br> - Camera <br> - Delivery_Zone <br> - Level Manager <br> - Hazards(TBD)|
 | **Comments** | This scene will be similar to a Tutorial Level. It will teach the player the basic kicking mechanics and introduce the first types of packages |
 
@@ -27,7 +29,7 @@ The game will be released as a Windows Executable
 | **Level 02 - Scene 02** | **Descriptions** |
 |---|---|
 | **Objective** | - **Player** will need to deliver the various different **packages** without losing/breaking them <br> - **Player** has optional mission objectives Ex. "Deliver packages in under 5 minutes"|
-| **Outgoing Transitions** | - TO Level 03 WHEN Player delivers all **packages** |
+| **Outgoing Transitions** | - TO Level 03 WHEN Player delivers all **packages**  <br> - To Lose Menu WHEN Player breaks all **packages**|
 | **Game Objects** | - Player <br> - Packages <br> - Canvas <br> - Camera <br> - Delivery_Zone <br> - Level Manager <br> - Hazards(TBD)|
 | **Comments** | Introduce new "Types" of packages and hazards |
 
@@ -35,30 +37,38 @@ The game will be released as a Windows Executable
 | **Level 03 - Scene 03** | **Descriptions** |
 |---|---|
 | **Objective** | - **Player** will need to deliver the various different **packages** without losing/breaking them <br> - **Player** has optional mission objectives Ex. "Deliver packages in under 5 minutes"|
-| **Outgoing Transitions** | - TO Level 04 WHEN Player delivers all **packages** | 
+| **Outgoing Transitions** | - TO Level 04 WHEN Player delivers all **packages** <br> - To Lose Menu WHEN Player breaks all **packages** | 
 | **Game Objects** | - Player <br> - Packages <br> - Canvas <br> - Camera <br> - Delivery_Zone <br> - Level Manager <br> - Hazards(TBD)|
 | **Comments** | N/A |
 
-## Lose Menu - Scene (Change Later)
-| **Lose Menu - Scene 00** | **Descriptions** |
+## Level 04 Final Level - Scene 04
+| **Level 04 Final Level - Scene 04** | **Descriptions** |
+|---|---|
+| **Objective** | - **Player** will need to deliver the various different **packages** without losing/breaking them <br> - **Player** has optional mission objectives Ex. "Deliver packages in under 5 minutes"|
+| **Outgoing Transitions** | - TO Win Menu WHEN Player delivers all **packages** <br> - To Lose Menu WHEN Player breaks all **packages**| 
+| **Game Objects** | - Player <br> - Packages <br> - Canvas <br> - Camera <br> - Delivery_Zone <br> - Level Manager <br> - Hazards(TBD)|
+| **Comments** | N/A |
+
+## Lose Menu - Scene 05
+| **Lose Menu - Scene 05** | **Descriptions** |
 |---|---|
 | **Objective** | - Displays the player with a "Failed Delivery" message and provide the statistics of the players run  |
 | **Outgoing Transitions** | - TO Main Menu WHEN Player presses "Back" button <br> - TO Level 01 WHEN Player presses "Restart" button|
 | **Game Objects** | - Lose Menu Manager <br> - Canvas <br> - Camera |
 | **Comments** | N/A |
 
-## Win Menu - Scene (Change Later)
-| **Win Menu - Scene 00** | **Descriptions** |
+## Win Menu - Scene 06
+| **Win Menu - Scene 06** | **Descriptions** |
 |---|---|
 | **Objective** | - Displays the player with a "Successful Delivery" message and provide the statistics of the players run  |
 | **Outgoing Transitions** | - TO Main Menu WHEN Player presses "Back" button <br> - TO Level 01 WHEN Player presses "Restart" button|
 | **Game Objects** | - Win Menu Manager <br> - Canvas <br> - Camera |
 | **Comments** | N/A |
 
-## Settings - Scene (Change Later)
-| **Settings - Scene 00** | **Descriptions** |
+## Settings - Scene 07
+| **Settings - Scene 07** | **Descriptions** |
 |---|---|
-| **Objective** | - Allows the Player to change settings like volume  |
+| **Objective** | - Allows the Player to change settings like volume <br> - Allows the Player to see the game controls |
 | **Outgoing Transitions** | - TO Main Menu WHEN Player presses "Back" button|
 | **Game Objects** | - Settings Manager <br> - Canvas <br> - Camera |
 | **Comments** | N/A |
