@@ -75,25 +75,89 @@ The game will be released as a Windows Executable
 
 # Level Designs
 ## Level 01
+
 # Game Objects / Component Diagrams
 # Game Object List
+
 ## Player (Prefab)
 | **Player** | **Game Object** |
 |---|---|
-| **Tags** | - Player  |
-| **Required Components** | - CharacterBody2D(This is the Player GO) <br> - AnimatedSprite2D <br> - CollisionShape2D(To Collide with physics) <br> - Area2D - With CollisionShape2D(To Detect packages)|
+| **Group** | - Player  |
+| **Required Nodes/Components** | - CharacterBody2D(This is the Player GO) <br> - AnimatedSprite2D <br> - CollisionShape2D(To Collide with physics) <br> - Area2D - With CollisionShape2D(To Detect packages)|
 | **Associated Game Objects** | - Package <br> - Level Manager <br> - Hazard|
 | **Comments** | This player will be used in all Level Scenes  |
 
 ## Packages (Prefab)
 | **Packages** | **Game Object** |
 |---|---|
-| **Tags** | - packages  |
-| **Required Components** | - AnimatedSprite2D <br> - CollisionShape2D(To Collide with physics) |
+| **Group** | - packages  |
+| **Required Nodes/Components** | - RigidBody2D(This is the Packages GO)- AnimatedSprite2D <br> - CollisionShape2D(To Collide with physics) |
 | **Associated Game Objects** | - Player <br> - Level Manager <br> - Hazard|
 | **Comments** | There will be many types of packages? |
 
+## Delivery_Zone (Prefab)
+| **Delivery_Zone** | **Game Object** |
+|---|---|
+| **Group** | - Delivery_Zone  |
+| **Required Nodes/Components** | "Fill in" |
+| **Associated Game Objects** | "Fill in"|
+| **Comments** | "Fill in" |
 
+## Hazard (Prefab)
+| **Hazard** | **Game Object** |
+|---|---|
+| **Group** | - Hazard  |
+| **Required Nodes/Components** | "Fill in" |
+| **Associated Game Objects** | "Fill in"|
+| **Comments** | "Fill in" |
+
+## HUD (Prefab)
+| **HUD** | **Game Object** |
+|---|---|
+| **Group** | - UI |
+| **Required Nodes/Components** | - CanvasLayer <br> - Label <br> - TextureProgressBar |
+| **Associated Game Objects** | Level_Manager |
+| **Comments** | This will be the HUD displaying the level objectives as well as the kicking meters |
+
+## Level_Manager
+| **Level_Manager** | **Game Object** |
+|---|---|
+| **Group** | - Levels  |
+| **Required Nodes/Components** | - Node <br> - Level_0# <br> - HUD <br> - Camera2D|
+| **Associated Game Objects** | Main Menu |
+| **Comments** | - Will handle the swapping of Levels <br> - Will handle the camera movement <br> - Will handle the HUD |
+
+## Level 01
+| **Level 01** | **Game Object** |
+|---|---|
+| **Group** | - Levels  |
+| **Required Nodes/Components** | - Player(GO) <br> - Package(GO) <br> - Delivery_Zone(GO) <br> - Hazard(GO) <br> - TileMap / TileMapLayer |
+| **Associated Game Objects** | Level_Manager |
+| **Comments** | - Levels get increasingly difficult as the level increases <br> - Move on to next level when all packages delivered |
+
+## Level 02
+| **Level 02** | **Game Object** |
+|---|---|
+| **Group** | - Levels  |
+| **Required Nodes/Components** | - Player(GO) <br> - Package(GO) <br> - Delivery_Zone(GO) <br> - Hazard(GO) <br> - TileMap / TileMapLayer |
+| **Associated Game Objects** | Level_Manager |
+| **Comments** | - Levels get increasingly difficult as the level increases <br> - Move on to next level when all packages delivered |
+
+## Level 03
+| **Level 03** | **Game Object** |
+|---|---|
+| **Group** | - Levels  |
+| **Required Nodes/Components** | - Player(GO) <br> - Package(GO) <br> - Delivery_Zone(GO) <br> - Hazard(GO) <br> - TileMap / TileMapLayer |
+| **Associated Game Objects** | Level_Manager |
+| **Comments** | - Levels get increasingly difficult as the level increases <br> - Move on to next level when all packages delivered |
+
+## Level 04
+| **Level 04** | **Game Object** |
+|---|---|
+| **Group** | - Levels  |
+| **Required Nodes/Components** | - Player(GO) <br> - Package(GO) <br> - Delivery_Zone(GO) <br> - Hazard(GO) <br> - TileMap / TileMapLayer |
+| **Associated Game Objects** | Level_Manager |
+| **Comments** | - Final Level|
 
 
 # Node/Component List
