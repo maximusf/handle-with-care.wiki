@@ -75,7 +75,7 @@ The game will be released as a Windows Executable
 | **Player** | **Game Object** |
 |---|---|
 | **Group** | - Player  |
-| **Required Nodes/Components** | - CharacterBody2D (Root Node) <br> - AnimatedSprite2D <br> - CollisionShape2D (To Collide with physics) <br> - Area2D (To Detect packages)|
+| **Required Nodes/Components** | - CharacterBody2D (Root Node) <br> - AnimatedSprite2D <br> - CollisionShape2D (To Collide with physics) <br> - Area2D (To Detect packages) <br> - AudioStreamPlayer2D|
 | **Associated Game Objects** | - Package <br> - Level_Manager <br> - Hazard|
 | **Comments** | - This player will be used in all Level Scenes  |
 
@@ -83,7 +83,7 @@ The game will be released as a Windows Executable
 | **Package** | **Game Object** |
 |---|---|
 | **Group** | - packages  |
-| **Required Nodes/Components** | - RigidBody2D (Root Node) <br> - AnimatedSprite2D <br> - CollisionShape2D(To Collide with physics) |
+| **Required Nodes/Components** | - RigidBody2D (Root Node) <br> - AnimatedSprite2D <br> - CollisionShape2D(To Collide with physics) <br> AudioStreamPlayer2D |
 | **Associated Game Objects** | - Player <br> - Level_Manager <br> - Hazard|
 | **Comments** | - There will be many types of packages |
 
@@ -91,7 +91,7 @@ The game will be released as a Windows Executable
 | **Delivery_Zone** | **Game Object** |
 |---|---|
 | **Group** | - Delivery_Zone  |
-| **Required Nodes/Components** | - Area2D (Root Node) <br> - CollisionShape2D <br> - Label <br> - Sprite2D |
+| **Required Nodes/Components** | - Area2D (Root Node) <br> - CollisionShape2D <br> - Label <br> - Sprite2D <br> AudioStreamPlayer2D |
 | **Associated Game Objects** | - Packages <br> - Level_Manager |
 | **Comments** | - The location where the packages will be delivered <br> - The Label will display how many packages are required in the zone|
 
@@ -107,9 +107,9 @@ The game will be released as a Windows Executable
 | **Level_Manager** | **Game Object** |
 |---|---|
 | **Group** | - Levels  |
-| **Required Nodes/Components** | - Node (Root Node) <br> - Level_0# (The current Level) <br> - User_Interface <br> - Camera2D|
+| **Required Nodes/Components** | - Node (Root Node) <br> - Level_0# (The current Level) <br> - User_Interface <br> - Camera2D <br> - AudioStreamPlayer|
 | **Associated Game Objects** | N/A |
-| **Comments** | - This is the main node that everything will be played on - Will handle the swapping of Levels <br> - Will handle the camera movement <br> - Will handle the UI |
+| **Comments** | - This is the main node that everything will be played on - Will handle the swapping of Levels <br> - Will handle the camera movement <br> - Will handle the UI <br> - Will handle the background music |
 
 ## User_Interface
 | **User_Interface** | **Game Object** |
@@ -123,7 +123,7 @@ The game will be released as a Windows Executable
 | **Main_Menu** | **Game Object** |
 |---|---|
 | **Group** | - UI |
-| **Required Nodes/Components** | - Control (Root Node) <br> - Button <br> - Label |
+| **Required Nodes/Components** | - Control (Root Node) <br> - Button <br> - Label <br> - AudioStreamPlayer|
 | **Associated Game Objects** | - Level_Manager |
 | **Comments** | - This will be the UI that displays a Play Button, Settings Button, and Exit Button |
 
@@ -131,7 +131,7 @@ The game will be released as a Windows Executable
 | **Settings_Menu** | **Game Object** |
 |---|---|
 | **Group** | - UI |
-| **Required Nodes/Components** | - Control (Root Node) <br> - Button <br> - Label |
+| **Required Nodes/Components** | - Control (Root Node) <br> - Button <br> - Label <br> - AudioStreamPlayer|
 | **Associated Game Objects** | - Level_Manager |
 | **Comments** | - This will be the UI that displays game controls <br> - Allows the user to change the volume for sounds <br> - Has a back button to return to Main_Menu |
 
@@ -139,7 +139,7 @@ The game will be released as a Windows Executable
 | ** Win_Menu** | **Game Object** |
 |---|---|
 | **Group** | - UI |
-| **Required Nodes/Components** | - Control (Root Node) <br> - Button <br> - Label |
+| **Required Nodes/Components** | - Control (Root Node) <br> - Button <br> - Label <br> - AudioStreamPlayer|
 | **Associated Game Objects** | - Level_Manager |
 | **Comments** | - This will be the UI that displays a win screen <br> - Shows the stats of the Player <br> - Has a back button to return to Main_Menu |
 
@@ -147,7 +147,7 @@ The game will be released as a Windows Executable
 | ** Lose_Menu** | **Game Object** |
 |---|---|
 | **Group** | - UI |
-| **Required Nodes/Components** | - Control (Root Node) <br> - Button <br> - Label |
+| **Required Nodes/Components** | - Control (Root Node) <br> - Button <br> - Label <br> - AudioStreamPlayer|
 | **Associated Game Objects** | - Level_Manager |
 | **Comments** | - This will be the UI that displays a lose screen <br> - Shows the stats of the Player <br> - Has a back button to return to Main_Menu |
 
@@ -195,40 +195,91 @@ The game will be released as a Windows Executable
 
 # Node/Component List
 
+| **CharacterBody2D** | **Node** |
+|---|---|
+| **Description** | - Handles player movement and collisions with the level <br> - Will be used as the root node for the Player Game Object |
+| **Comments** | - Provided by Godot |
+
+| **RigidBody2D** | **Node** |
+|---|---|
+| **Description** | - Gives package physics <br> - Will be used as the root node for the Package Game Object |
+| **Comments** | - Provided by Godot |
+
 | **AnimatedSprite2D** | **Node** |
 |---|---|
 | **Description** | - Responsible for handling our animations for Game Objects |
-| **Comments** | Provided by Godot |
+| **Comments** | - Provided by Godot |
+
+| **Sprite2D** | **Node** |
+|---|---|
+| **Description** | - Responsible for handling our animations for Game Objects |
+| **Comments** | - Provided by Godot |
 
 | **CollisionShape2D** | **Node** |
 |---|---|
 | **Description** | - Defines the character's collision boundaries and allows it to interact with other objects and the environment with engine physics |
-| **Comments** | Provided by Godot |
+| **Comments** | - Provided by Godot |
 
 | **Area2D** | **Node** |
 |---|---|
 | **Description** | - Will be used to detect physics bodies entering or exiting. <br> - When the package is in kicking range <br> - When the package is in the delivery zone |
-| **Comments** | Provided by Godot |
+| **Comments** | - Provided by Godot |
 
 | **Camera2D** | **Node** |
 |---|---|
 | **Description** | - Allows the player to view the game by following game objects in the scene <br> - Camera will follow the Player Game Object <br> - When Player kicks a package, while the package is in the air the camera will follow the package <br> - When package touches the ground, the camera will smoothly go back to following the player |
-| **Comments** | Provided by Godot |
+| **Comments** | - Provided by Godot |
 
-| **TileMap / TileMapLayer** | **Node** |
+| **Node** | **Node** |
 |---|---|
-| **Description** | - Will be used to draw the levels |
-| **Comments** | Provided by Godot |
+| **Description** | - Base Node that's used to organize game objects <br> Root Node for Level_Manager |
+| **Comments** | - Provided by Godot |
 
-| **CharacterBody2D** | **Node** |
+| **Node2D** | **Node** |
 |---|---|
-| **Description** | - Will be used as the root node for the Player Game Object |
-| **Comments** | Provided by Godot |
+| **Description** | - A 2D Base Node with position, rotation, and scale that's used to organize game objects. <br> Root Node for each Level |
+| **Comments** | - Provided by Godot |
 
-| **RigidBody2D** | **Node** |
+| **TileMapLayer** | **Node** |
 |---|---|
-| **Description** | - Will be used as the root node for the Package Game Object |
-| **Comments** | Provided by Godot |
+| **Description** | - Will be used to draw the levels <br> - Used by each Level |
+| **Comments** | - Provided by Godot |
+
+| **CanvasLayer** | **Node** |
+|---|---|
+| **Description** | - Puts all UI in front of the level <br> - Root node for User_Interface  |
+| **Comments** | - Provided by Godot |
+
+| **Control** | **Node** |
+|---|---|
+| **Description** | - Base node for UI panels <br> - Root node for all Menus and HUD  |
+| **Comments** | - Provided by Godot |
+
+| **Button** | **Node** |
+|---|---|
+| **Description** | - Clickable UI Element <br> - Used to press Play, Exit, Back... etc |
+| **Comments** | - Provided by Godot |
+
+| **Label** | **Node** |
+|---|---|
+| **Description** | - Displays text <br> - Used in all User_Interface Game Objects |
+| **Comments** | - Provided by Godot |
+
+| **TextureProgressBar(Warranted to change)** | **Node** | 
+|---|---|
+| **Description** | - Displays a progress bar <br> - Used for kick-power |
+| **Comments** | - Provided by Godot |
+
+| **AudioStreamPlayer** | **Node** |
+|---|---|
+| **Description** | - Plays non-positional audio <br> - Used for background music and menu SFX |
+| **Comments** | - Provided by Godot |
+
+| **AudioStreamPlayer2D** | **Node** |
+|---|---|
+| **Description** | - Plays positional audio <br> - Used for in-game SFX  |
+| **Comments** | - Provided by Godot |
+
 
 
 
