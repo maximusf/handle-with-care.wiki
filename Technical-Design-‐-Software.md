@@ -83,7 +83,7 @@ The game will be released as a Windows Executable
 | **Package** | **Game Object** |
 |---|---|
 | **Group** | - packages  |
-| **Required Nodes/Components** | - RigidBody2D (Root Node) <br> - AnimatedSprite2D <br> - CollisionShape2D(To Collide with physics) <br> AudioStreamPlayer2D |
+| **Required Nodes/Components** | - RigidBody2D (Root Node) <br> - AnimatedSprite2D <br> - CollisionShape2D(To Collide with physics) <br> - AudioStreamPlayer2D |
 | **Associated Game Objects** | - Player <br> - Level_Manager <br> - Hazard|
 | **Comments** | - There will be many types of packages |
 
@@ -91,7 +91,7 @@ The game will be released as a Windows Executable
 | **Delivery_Zone** | **Game Object** |
 |---|---|
 | **Group** | - Delivery_Zone  |
-| **Required Nodes/Components** | - Area2D (Root Node) <br> - CollisionShape2D <br> - Label <br> - Sprite2D <br> AudioStreamPlayer2D |
+| **Required Nodes/Components** | - Area2D (Root Node) <br> - CollisionShape2D <br> - Label <br> - Sprite2D <br> - AudioStreamPlayer2D |
 | **Associated Game Objects** | - Packages <br> - Level_Manager |
 | **Comments** | - The location where the packages will be delivered <br> - The Label will display how many packages are required in the zone|
 
@@ -212,7 +212,7 @@ The game will be released as a Windows Executable
 
 | **Sprite2D** | **Node** |
 |---|---|
-| **Description** | - Responsible for handling our animations for Game Objects |
+| **Description** | - Displays a 2D image <br> - Used for Delivery Zone |
 | **Comments** | - Provided by Godot |
 
 | **CollisionShape2D** | **Node** |
@@ -265,7 +265,7 @@ The game will be released as a Windows Executable
 | **Description** | - Displays text <br> - Used in all User_Interface Game Objects |
 | **Comments** | - Provided by Godot |
 
-| **TextureProgressBar(Warranted to change)** | **Node** | 
+| **TextureProgressBar (Subject to change)** | **Node** | 
 |---|---|
 | **Description** | - Displays a progress bar <br> - Used for kick-power |
 | **Comments** | - Provided by Godot |
