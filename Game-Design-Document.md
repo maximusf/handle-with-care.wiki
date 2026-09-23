@@ -30,7 +30,7 @@ The delivery zone is the destination for the packages. As long as all the packag
 When all the packages are delivered the player will get a score based on the condition of them. Ideally the player will want to kick the packages as little as possible to cause the least damage.
 
 ## Objectives
-The main objective is to deliver all packages to the delivery zone while they suffering the least amount of damage.
+The main objective is to deliver all packages to the delivery zone while they suffer the least amount of damage.
 
 ### Conflict
 The player must efficiently kick the package until the delivery is completed while avoiding all hazards. The better the condition of the package the higher the player's score. 
