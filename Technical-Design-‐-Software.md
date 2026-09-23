@@ -285,17 +285,17 @@ The game will be released as a Windows Executable
 ## Visual Assets
 
 | Player Sprite Body |
-|---|---|
-| **Description**| Asset for player body |
-| **Format**| TBD... |
-| **Animated Sequences**| - Jump - Walk - Kick  |
-| **Comments**| The player character will have a separate body from their head. This will make it easier for the player to tell where they are aiming. |
+|---|
+| **Description** | Asset for player body |
+| **Format** | TBD... |
+| **Animated Sequences** | - Jump <br> -  Walk <br> - Kick  |
+| **Comments** | The player character will have a separate body from their head. This will make it easier for the player to tell where they are aiming. |
 | **Concept Art** | |
 
 ## Audio Assets
 | Example audio |
-|---|---|
+|---|
 | **Description** | TBD... |
 | **Format** | TBD... |
 | **Comments** | TBD... |
-| **Concept Art** | |
+| **Concept Art** | TBD... |
