@@ -284,18 +284,246 @@ The game will be released as a Windows Executable
 # Art List
 ## Visual Assets
 
-| Player Sprite Body | |
+| Player Sprite Body | Details |
 |---|---|
 | **Description** | Asset for player body |
-| **Format** | TBD... |
+| **Format** | PNG RBGA Sprite Sheet with 256x256 cells |
 | **Animated Sequences** | - Jump <br> - Walk <br> - Kick  |
 | **Comments** | The player character will have a separate body from their head. This will make it easier for the player to tell where they are aiming. |
 | **Concept Art** | |
 
-## Audio Assets
-| Example audio | |
+| Player Sprite Head | Details |
 |---|---|
-| **Description** | TBD... |
-| **Format** | TBD... |
+| **Description** | Asset for player head |
+| **Format** | PNG RBGA Sprite Sheet with 256x256 cells |
+| **Animated Sequences** | Eye brows will furrow when the bar hits the max power and relax when low power  |
+| **Comments** | Separate from the player body to follow the direction arrow |
+| **Concept Art** | |
+
+| Package - Full health | Details |
+|---|---|
+| **Description** | Package when it has full health |
+| **Format** | PNG RBGA |
+| **Comments** | N/A |
+| **Concept Art** | |
+
+| Package Medium Health | Details |
+|---|---|
+| **Description** | Package when it is slightly damaged |
+| **Format** | PNG RBGA |
+| **Comments** | N/A |
+| **Concept Art** | |
+
+| Package - Low Health | Details |
+|---|---|
+| **Description** | Package when it is nearly destroyed |
+| **Format** | PNG RBGA |
+| **Comments** | N/A |
+| **Concept Art** | |
+
+| Checkmark Sprite | Details |
+|---|---|
+| **Description** | Check mark to go over delivered packages |
+| **Format** | PNG RBGA |
+| **Comments** | N/A |
+| **Concept Art** | |
+
+| X mark spite | Details |
+|---|---|
+| **Description** | X mark to go over destroyed packages |
+| **Format** | PNG RBGA |
+| **Comments** | N/A |
+| **Concept Art** | |
+
+| Ground - Grassy | Details |
+|---|---|
+| **Description** | Sprite for ground consisting of grass and dirt.  |
+| **Format** | PNG RBGA |
+| **Comments** | N/A |
+| **Concept Art** | |
+
+| Ground - Interior flooring | Details |
+|---|---|
+| **Description** | Sprite for an interior ground. Tile flooring |
+| **Format** | PNG RBGA |
+| **Comments** | N/A |
+| **Concept Art** | |
+
+| Concrete Wall | Details |
+|---|---|
+| **Description** | Walls for a building made of concrete. |
+| **Format** | PNG RBGA |
+| **Comments** | N/A |
+| **Concept Art** | |
+
+| Roof | Details |
+|---|---|
+| **Description** | Roof for a building with black tiles. |
+| **Format** | PNG RBGA |
+| **Comments** | N/A |
+| **Concept Art** | |
+
+| Level Main BG | Details |
+|---|---|
+| **Description** | Background seen behind the player.  |
+| **Format** | PNG RBGA |
+| **Comments** | The main background for levels. This sprite will at least be 1920x1080 and extended to better fit levels. In the future might be modified to be themed. |
+| **Concept Art** | |
+
+| Spikes | Details |
+|---|---|
+| **Description** | Spikes hazard. |
+| **Format** | PNG RBGA |
+| **Comments** | The spikes will attach to walls or floors. |
+| **Concept Art** | |
+
+| Puddle Sprite | Details |
+|---|---|
+| **Description** | Puddle Hazard |
+| **Format** | PNG RBGA Sprite Sheet with 256x256 cells |
+| **Animated Sequences** | Swirling |
+| **Comments** | N/A|
+| **Concept Art** | |
+
+| Main Menu BG | Details |
+|---|---|
+| **Description** | Background for main menu |
+| **Format** | PNG RBGA |
+| **Comments** | Required to be at least 1920x1080. |
+| **Concept Art** | |
+
+| Settings Menu BG | Details |
+|---|---|
+| **Description** | Background for settings menu |
+| **Format** | PNG RBGA |
+| **Comments** | Required to be at least 1920x1080. |
+| **Concept Art** | |
+
+| Win Overlay | Details |
+|---|---|
+| **Description** | Will appear on the player's screen when they win. |
+| **Format** | PNG RBGA Sprite Sheet with 256x256 cells |
+| **Animated Sequences** | Confetti |
+| **Comments** | Animation not necessary but would be nice. |
+| **Concept Art** | |
+
+| Lose Overlay | Details |
+|---|---|
+| **Description** | Will appear on the player's screen when they lose. |
+| **Format** | PNG RBGA |
+| **Comments** | N/A |
+| **Concept Art** | |
+
+| Provided Font | Details |
+|---|---|
+| **Description** | Font provided by Godot |
+| **Format** | Font |
+| **Comments** | N/A |
+| **Concept Art** | |
+
+| Template | Details |
+|---|---|
+| **Description** |  |
+| **Format** | PNG RBGA Sprite Sheet with 256x256 cells |
+| **Animated Sequences** |  |
+| **Comments** | |
+| **Concept Art** | |
+
+## Audio Assets
+
+| Main theme | Details |
+|---|---|
+| **Description** | Main theme that plays during the main menu and settings |
+| **Type** | Music |
+| **Format** | MP3, 44.1 kHz, 24-bit, 128kbps |
 | **Comments** | TBD... |
-| **Concept Art** | TBD... |
+| **Concept Art** |  |
+
+
+| Level Theme | Details |
+|---|---|
+| **Description** | The basic level theme. |
+| **Type** | music |
+| **Format** | MP3, 44.1 kHz, 24-bit, 128kbps |
+| **Comments** | Minimalistic |
+| **Concept Art** | The rain formally known as purple from Risk of Rain 2 |
+
+| Win Chime | Details |
+|---|---|
+| **Description** | The sound that will play when the player wins. |
+| **Type** | SFX |
+| **Format** | MP3, 44.1 kHz, 24-bit, 128kbps |
+| **Comments** | Will probably sound like Happy Wheel's win sound. |
+| **Concept Art** |  |
+
+| Lose Sound | Details |
+|---|---|
+| **Description** | The sound that will play when the player loses. |
+| **Type** | SFX |
+| **Format** | MP3, 44.1 kHz, 24-bit, 128kbps |
+| **Comments** | Will resemble Team Fortress 2 losing sound with boos. |
+| **Concept Art** |  |
+
+| Kick | Details |
+|---|---|
+| **Description** | The sound that will play when the player kicks a package. |
+| **Type** | SFX |
+| **Format** | MP3, 44.1 kHz, 24-bit, 128kbps |
+| **Comments** | N/A |
+| **Concept Art** |  |
+
+| Whoosh | Details |
+|---|---|
+| **Description** | The sound that will play when the package is traveling through the air |
+| **Type** | SFX |
+| **Format** | MP3, 44.1 kHz, 24-bit, 128kbps |
+| **Comments** |  |
+| **Concept Art** |  |
+
+| Plop - solid | Details |
+|---|---|
+| **Description** | The sound that plays when the package collides with a solid surface. |
+| **Type** | SFX |
+| **Format** | MP3, 44.1 kHz, 24-bit, 128kbps |
+| **Comments** | N/A |
+| **Concept Art** |  |
+
+| Plop - Hazard | Details |
+|---|---|
+| **Description** |  The sound that plays when the package collides with a hazard. |
+| **Type** |  SFX|
+| **Format** | MP3, 44.1 kHz, 24-bit, 128kbps |
+| **Comments** |  |
+| **Concept Art** |  |
+
+| Package destroyed | Details |
+|---|---|
+| **Description** | The sound that plays when a package is destroyed.  |
+| **Type** | SFX |
+| **Format** | MP3, 44.1 kHz, 24-bit, 128kbps |
+| **Comments** | N/A |
+| **Concept Art** |  |
+
+| Player jump | Details |
+|---|---|
+| **Description** | Sound that plays when the player jumps. |
+| **Type** | SFX |
+| **Format** | MP3, 44.1 kHz, 24-bit, 128kbps |
+| **Comments** | N/A |
+| **Concept Art** |  |
+
+| Player land | Details |
+|---|---|
+| **Description** | The sound that plays when the player lands. |
+| **Type** | SFX |
+| **Format** | MP3, 44.1 kHz, 24-bit, 128kbps |
+| **Comments** | N/A |
+| **Concept Art** |  |
+
+| Template | Details |
+|---|---|
+| **Description** |  |
+| **Type** | |
+| **Format** | MP3, 44.1 kHz, 24-bit, 128kbps |
+| **Comments** |  |
+| **Concept Art** |  |
