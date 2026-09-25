@@ -408,7 +408,7 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Comments** | N/A |
 | **Concept Art** | <img width="384" alt="Checkmark sprite" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_checkmark.png" /> |
 
-| X mark spite | Details |
+| X mark sprite | Details |
 |---|---|
 | **Description** | X mark to go over destroyed packages |
 | **Format** | PNG RGBA |
@@ -542,7 +542,7 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Type** | music |
 | **Format** | MP3, 44.1 kHz, 24-bit, 128kbps |
 | **Comments** | Minimalistic |
-| **Concept Art** | The rain formally known as purple from Risk of Rain 2 |
+| **Concept Art** | The rain formerly known as purple from Risk of Rain 2 |
 
 | Win Chime | Details |
 |---|---|
