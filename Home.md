@@ -6,7 +6,7 @@
 - Carlos Mendoza
 - Maximus Fernandez
 
-[image about the capsule art here: the courier kicking a damaged package down the hotel hallway toward a green delivery mat, with the "Handle With Care" title]
+<img width="960" alt="Handle With Care capsule art" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/01_capsule_art.png" />
 
 ## Contents
 1. [[Game Design Document]]
