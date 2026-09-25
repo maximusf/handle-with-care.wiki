@@ -608,14 +608,6 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Comments** | N/A |
 | **Concept Art** |  |
 
-| Template | Details |
-|---|---|
-| **Description** |  |
-| **Type** | |
-| **Format** | MP3, 44.1 kHz, 24-bit, 128kbps |
-| **Comments** |  N/A |
-| **Concept Art** |  |
-
 | Lever | Details |
 |---|---|
 | **Description** |  The sound a lever will make when flipped. |
