@@ -494,19 +494,28 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Comments** | N/A |
 | **Concept Art** | [image about the Lose Overlay concept art here] |
 
+
+| Lever | Details |
+|---|---|
+| **Description** | A lever that will be flipped to activate something. |
+| **Format** | PNG RBGA Sprite Sheet with 256x256 cells |
+| **Animated Sequences** | - Flip on <br> - Flip off |
+| **Comments** | N/A |
+| **Concept Art** | |
+
+| Pressure Plate | Details |
+|---|---|
+| **Description** | A pressure plate on a surface that can be activated. |
+| **Format** | PNG RBGA Sprite Sheet with 256x256 cells |
+| **Animated Sequences** | - Unpressed <br> - Pressed |
+| **Comments** | N/A |
+| **Concept Art** | |
+
 | Provided Font | Details |
 |---|---|
 | **Description** | Font provided by Godot |
 | **Format** | Font |
 | **Comments** | N/A |
-| **Concept Art** | |
-
-| Template | Details |
-|---|---|
-| **Description** |  |
-| **Format** | PNG RBGA Sprite Sheet with 256x256 cells |
-| **Animated Sequences** |  |
-| **Comments** | |
 | **Concept Art** | |
 
 ## Audio Assets
@@ -518,7 +527,6 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Format** | MP3, 44.1 kHz, 24-bit, 128kbps |
 | **Comments** | TBD... |
 | **Concept Art** |  |
-
 
 | Level Theme | Details |
 |---|---|
@@ -606,4 +614,20 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Type** | |
 | **Format** | MP3, 44.1 kHz, 24-bit, 128kbps |
 | **Comments** |  |
+| **Concept Art** |  |
+
+| Lever | Details |
+|---|---|
+| **Description** |  The sound a lever will make when flipped. |
+| **Type** | SFX |
+| **Format** | MP3, 44.1 kHz, 24-bit, 128kbps |
+| **Comments** | N/A |
+| **Concept Art** |  |
+
+| Pressure Plate | Details |
+|---|---|
+| **Description** | The sound a pressure plate will make when pressed |
+| **Type** | SFX |
+| **Format** | MP3, 44.1 kHz, 24-bit, 128kbps |
+| **Comments** |  N/A |
 | **Concept Art** |  |
