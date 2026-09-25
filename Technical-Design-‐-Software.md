@@ -370,7 +370,7 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Format** | PNG RBGA Sprite Sheet with 256x256 cells |
 | **Animated Sequences** | - Jump <br> - Walk <br> - Kick  |
 | **Comments** | The player character will have a separate body from their head. This will make it easier for the player to tell where they are aiming. |
-| **Concept Art** | [image about the Player Sprite Body concept art here] |
+| **Concept Art** | <img width="384" height="295" alt="player_preview_Body_8x" src="https://github.com/user-attachments/assets/8669e6e5-1657-4df4-9ce6-0d40b052a8ab" /> |
 
 | Player Sprite Head | Details |
 |---|---|
@@ -378,14 +378,14 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Format** | PNG RBGA Sprite Sheet with 256x256 cells |
 | **Animated Sequences** | Eye brows will furrow when the bar hits the max power and relax when low power  |
 | **Comments** | Separate from the player body to follow the direction arrow |
-| **Concept Art** | [image about the Player Sprite Head concept art here] |
+| **Concept Art** | <img width="270" height="223" alt="player_preview_HEAD8x" src="https://github.com/user-attachments/assets/7d475564-0bbd-4f68-9c7f-9737be773833" /> |
 
 | Package - Full health | Details |
 |---|---|
 | **Description** | Package when it has full health |
 | **Format** | PNG RBGA |
 | **Comments** | N/A |
-| **Concept Art** | [image about the Package - Full health concept art here] |
+| **Concept Art** | <img width="248" height="256" alt="package_preview_FULL8x" src="https://github.com/user-attachments/assets/ba79a8ce-2f01-4c7c-9b25-d59e866677db" /> |
 
 | Package Medium Health | Details |
 |---|---|
@@ -484,8 +484,8 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Description** | Will appear on the player's screen when they win. |
 | **Format** | PNG RBGA Sprite Sheet with 256x256 cells |
 | **Animated Sequences** | Confetti |
-| **Comments** | Animation not necessary but would be nice. |
-| **Concept Art** | [image about the Win Overlay concept art here] |
+| **Comments** | Animation not necessary but would be nice. It will be similar to happy wheels "victory" screen. |
+| **Concept Art** | <img width="600" height="304" alt="image" src="https://github.com/user-attachments/assets/2924903b-3417-4da9-866e-18dc3745ee97" /> |
 
 | Lose Overlay | Details |
 |---|---|
