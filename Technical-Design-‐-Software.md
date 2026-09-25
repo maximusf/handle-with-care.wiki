@@ -119,6 +119,15 @@ Since every kick wears down the package, each delivery route is designed to take
 [image about the Level 04 layout here: side view of the stairwell with landings, delivery doors on each landing, breakable windows, the robot vacuum and housekeeping cart, and the wall switch]
 
 # Game Objects / Component Diagrams
+## Main Menu
+[image about the Main Menu game object / component diagram here]
+
+## Levels 01-04
+[image about the Level 01-04 game object / component diagram here: Level_Manager, the level, Player, Package, Delivery_Zone, Hazard, User_Interface, and their nodes]
+
+## Win / Lose / Settings Menus
+[image about the Win, Lose, and Settings menu game object / component diagram here]
+
 # Game Object List
 
 ## Player (Prefab)
@@ -340,7 +349,7 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Format** | PNG RBGA Sprite Sheet with 256x256 cells |
 | **Animated Sequences** | - Jump <br> - Walk <br> - Kick  |
 | **Comments** | The player character will have a separate body from their head. This will make it easier for the player to tell where they are aiming. |
-| **Concept Art** | |
+| **Concept Art** | [image about the Player Sprite Body concept art here] |
 
 | Player Sprite Head | Details |
 |---|---|
@@ -348,84 +357,84 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Format** | PNG RBGA Sprite Sheet with 256x256 cells |
 | **Animated Sequences** | Eye brows will furrow when the bar hits the max power and relax when low power  |
 | **Comments** | Separate from the player body to follow the direction arrow |
-| **Concept Art** | |
+| **Concept Art** | [image about the Player Sprite Head concept art here] |
 
 | Package - Full health | Details |
 |---|---|
 | **Description** | Package when it has full health |
 | **Format** | PNG RBGA |
 | **Comments** | N/A |
-| **Concept Art** | |
+| **Concept Art** | [image about the Package - Full health concept art here] |
 
 | Package Medium Health | Details |
 |---|---|
 | **Description** | Package when it is slightly damaged |
 | **Format** | PNG RBGA |
 | **Comments** | N/A |
-| **Concept Art** | |
+| **Concept Art** | [image about the Package Medium Health concept art here] |
 
 | Package - Low Health | Details |
 |---|---|
 | **Description** | Package when it is nearly destroyed |
 | **Format** | PNG RBGA |
 | **Comments** | N/A |
-| **Concept Art** | |
+| **Concept Art** | [image about the Package - Low Health concept art here] |
 
 | Checkmark Sprite | Details |
 |---|---|
 | **Description** | Check mark to go over delivered packages |
 | **Format** | PNG RBGA |
 | **Comments** | N/A |
-| **Concept Art** | |
+| **Concept Art** | [image about the Checkmark Sprite concept art here] |
 
 | X mark spite | Details |
 |---|---|
 | **Description** | X mark to go over destroyed packages |
 | **Format** | PNG RBGA |
 | **Comments** | N/A |
-| **Concept Art** | |
+| **Concept Art** | [image about the X mark sprite concept art here] |
 
 | Ground - Grassy | Details |
 |---|---|
 | **Description** | Sprite for ground consisting of grass and dirt.  |
 | **Format** | PNG RBGA |
 | **Comments** | N/A |
-| **Concept Art** | |
+| **Concept Art** | [image about the Ground - Grassy concept art here] |
 
 | Ground - Interior flooring | Details |
 |---|---|
 | **Description** | Sprite for an interior ground. Tile flooring |
 | **Format** | PNG RBGA |
 | **Comments** | N/A |
-| **Concept Art** | |
+| **Concept Art** | [image about the Ground - Interior flooring concept art here] |
 
 | Concrete Wall | Details |
 |---|---|
 | **Description** | Walls for a building made of concrete. |
 | **Format** | PNG RBGA |
 | **Comments** | N/A |
-| **Concept Art** | |
+| **Concept Art** | [image about the Concrete Wall concept art here] |
 
 | Roof | Details |
 |---|---|
 | **Description** | Roof for a building with black tiles. |
 | **Format** | PNG RBGA |
 | **Comments** | N/A |
-| **Concept Art** | |
+| **Concept Art** | [image about the Roof concept art here] |
 
 | Level Main BG | Details |
 |---|---|
 | **Description** | Background seen behind the player.  |
 | **Format** | PNG RBGA |
 | **Comments** | The main background for levels. This sprite will at least be 1920x1080 and extended to better fit levels. In the future might be modified to be themed. |
-| **Concept Art** | |
+| **Concept Art** | [image about the Level Main BG concept art here] |
 
 | Spikes | Details |
 |---|---|
 | **Description** | Spikes hazard. |
 | **Format** | PNG RBGA |
 | **Comments** | The spikes will attach to walls or floors. |
-| **Concept Art** | |
+| **Concept Art** | [image about the Spikes concept art here] |
 
 | Puddle Sprite | Details |
 |---|---|
@@ -433,21 +442,21 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Format** | PNG RBGA Sprite Sheet with 256x256 cells |
 | **Animated Sequences** | Swirling |
 | **Comments** | N/A|
-| **Concept Art** | |
+| **Concept Art** | [image about the Puddle Sprite concept art here] |
 
 | Main Menu BG | Details |
 |---|---|
 | **Description** | Background for main menu |
 | **Format** | PNG RBGA |
 | **Comments** | Required to be at least 1920x1080. |
-| **Concept Art** | |
+| **Concept Art** | [image about the Main Menu BG concept art here] |
 
 | Settings Menu BG | Details |
 |---|---|
 | **Description** | Background for settings menu |
 | **Format** | PNG RBGA |
 | **Comments** | Required to be at least 1920x1080. |
-| **Concept Art** | |
+| **Concept Art** | [image about the Settings Menu BG concept art here] |
 
 | Win Overlay | Details |
 |---|---|
@@ -455,14 +464,14 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Format** | PNG RBGA Sprite Sheet with 256x256 cells |
 | **Animated Sequences** | Confetti |
 | **Comments** | Animation not necessary but would be nice. |
-| **Concept Art** | |
+| **Concept Art** | [image about the Win Overlay concept art here] |
 
 | Lose Overlay | Details |
 |---|---|
 | **Description** | Will appear on the player's screen when they lose. |
 | **Format** | PNG RBGA |
 | **Comments** | N/A |
-| **Concept Art** | |
+| **Concept Art** | [image about the Lose Overlay concept art here] |
 
 | Provided Font | Details |
 |---|---|
