@@ -162,9 +162,26 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Hazard** | **Game Object** |
 |---|---|
 | **Group** | - Hazard  |
-| **Required Nodes/Components** | "Fill in" |
-| **Associated Game Objects** | "Fill in"|
-| **Comments** | "Fill in" |
+| **Required Nodes/Components** | - Area2D (Root Node) <br> - CollisionShape2D <br> - Sprite2D <br> - AudioStreamPlayer2D |
+| **Associated Game Objects** | - Packages <br> - Level_Manager |
+| **Comments** | - There are multiple hazards with differing sprite images and audio, but they all essentially do the same thing which is to manipulate the packages position |
+
+## Pressure Plate (Prefab)
+| **Pressure Plate** | **Game Object** |
+|---|---|
+| **Group** | - interaction  |
+| **Required Nodes/Components** | - Area2D (Root Node) <br> - CollisionShape2D <br> - Sprite2D <br> - AudioStreamPlayer2D |
+| **Associated Game Objects** | - Player <br> - Packages <br> - Level_Manager |
+| **Comments** | - Detects if either the player or package is on top  |
+
+## Pressure Plate (Prefab)
+| **Lever** | **Game Object** |
+|---|---|
+| **Group** | - interaction  |
+| **Required Nodes/Components** | - Area2D (Root Node) <br> - CollisionShape2D <br> - Sprite2D <br> - AudioStreamPlayer2D |
+| **Associated Game Objects** | - Player <br> - Packages <br> - Level_Manager |
+| **Comments** | - Can be pulled by collision by both the package and player  |
+
 
 ## Level_Manager
 | **Level_Manager** | **Game Object** |
