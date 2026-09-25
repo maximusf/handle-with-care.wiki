@@ -511,6 +511,14 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Comments** | N/A |
 | **Concept Art** | |
 
+| Power Arrow | Details |
+|---|---|
+| **Description** | Arrow that shows the direction of a kick. |
+| **Format** | PNG RBGA Sprite Sheet with 256x256 cells |
+| **Animated Sequences** | Goes from low power to full power  |
+| **Comments** | Will start off green and transition to red. |
+| **Concept Art** | |
+
 | Provided Font | Details |
 |---|---|
 | **Description** | Font provided by Godot |
