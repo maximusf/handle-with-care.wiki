@@ -3,6 +3,7 @@
 # Other Software / Tools
 * **Git / GitHub** - Host and manage game files and assets to centralize workflow to one unified source
 * **FL Studio** - Sound editing software to create music and sound effects
+* **Aseprite** - Create and animate sprites
 # Executable Platforms
 The game will be released as a Windows Executable
 # Scenes State Diagram
