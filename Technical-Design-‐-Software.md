@@ -565,7 +565,7 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Description** | The sound that will play when the package is traveling through the air |
 | **Type** | SFX |
 | **Format** | MP3, 44.1 kHz, 24-bit, 128kbps |
-| **Comments** |  |
+| **Comments** | N/A |
 | **Concept Art** |  |
 
 | Plop - solid | Details |
@@ -581,7 +581,7 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Description** |  The sound that plays when the package collides with a hazard. |
 | **Type** |  SFX|
 | **Format** | MP3, 44.1 kHz, 24-bit, 128kbps |
-| **Comments** |  |
+| **Comments** |  N/A |
 | **Concept Art** |  |
 
 | Package destroyed | Details |
@@ -613,7 +613,7 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Description** |  |
 | **Type** | |
 | **Format** | MP3, 44.1 kHz, 24-bit, 128kbps |
-| **Comments** |  |
+| **Comments** |  N/A |
 | **Concept Art** |  |
 
 | Lever | Details |
