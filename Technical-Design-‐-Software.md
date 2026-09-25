@@ -174,7 +174,7 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Associated Game Objects** | - Player <br> - Packages <br> - Level_Manager |
 | **Comments** | - Detects if either the player or package is on top  |
 
-## Pressure Plate (Prefab)
+## Lever (Prefab)
 | **Lever** | **Game Object** |
 |---|---|
 | **Group** | - interaction  |
