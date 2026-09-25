@@ -66,7 +66,57 @@ The game will be released as a Windows Executable
 | **Comments** | N/A |
 
 # Level Designs
-## Level 01
+All four levels take place in one hotel, with each level built as its own scene for a different area of the building. Each level begins with a dolly by the entrance that holds that level's package supply, and the dolly releases one package at a time. Every level provides one more package than the number of deliveries it requires, so a single destroyed or lost package can still be recovered from.
+
+If the player no longer has enough packages left to fill every remaining delivery zone, they will need to restart the level by pressing R. If every package in the level is destroyed, the player loses and the Failed Delivery screen appears.
+
+Delivery zones are marked mats in front of their destinations. When a package comes to rest on a mat, the mat turns yellow and a five-second proof of delivery photo timer begins. If the package is knocked off the mat, the timer resets. When the timer finishes, the camera flashes, the mat turns green, and the package locks in place. Once every mat in the level is green, a level complete sound effect plays, the exit unlocks, and the player can continue to the next level by pushing the dolly into the next area. While pushing the dolly, the player cannot jump or kick.
+
+Since every kick wears down the package, each delivery route is designed to take only about three to five kicks, leaving the player a few extra kicks to correct mistakes before the package is destroyed.
+
+## Level 01 Tutorial - Hotel Exterior
+| **Level 01 Tutorial** | **Details** |
+|---|---|
+| **Setting** | The loading area outside the hotel, where the delivery truck is parked |
+| **Deliveries** | 1 required, 2 available |
+| **Hazards** | - A small puddle that makes the package slide farther <br> - A curb and entry steps that make the package bounce |
+| **Puzzles** | None |
+| **Design Goal** | - Teaches moving, jumping, aiming, charging, and canceling a kick with short on-screen prompts <br> - Mostly flat ground so the player learns how charge affects distance <br> - Introduces the delivery mat and photo timer at the receiving platform by the hotel doors |
+
+[image about the Level 01 layout here: delivery truck and dolly on the left, flat ground with a curb, entry steps, and a puddle, and the receiving platform delivery mat by the hotel doors on the right]
+
+## Level 02 - Lobby
+| **Level 02** | **Details** |
+|---|---|
+| **Setting** | The hotel lobby with the front desk, a decorative fountain, and a luggage storage room |
+| **Deliveries** | 2 required, 3 available |
+| **Hazards** | - Wet floor that makes packages slide, marked by a wet floor sign that can also be used as a ramp <br> - Robot vacuum that patrols a fixed route and pushes packages off course <br> - Decorative fountain that ruins a package left in the water for more than a moment |
+| **Puzzles** | Wall lever that opens the luggage storage door when a package is kicked into it |
+| **Design Goal** | - Introduces moving hazards and the first puzzle <br> - Delivery mats are at the bell desk and inside the luggage storage room |
+
+[image about the Level 02 layout here: lobby with the dolly at the entrance, wet floor and sign, robot vacuum patrol route, fountain, wall lever, luggage storage door, and bell desk delivery mat]
+
+## Level 03 - Guest Hallway
+| **Level 03** | **Details** |
+|---|---|
+| **Setting** | A long guest hallway lined with numbered room doors |
+| **Deliveries** | 2 required, 4 available |
+| **Hazards** | - Housekeeping cart that moves along the hallway and blocks or deflects packages <br> - Guest room doors that swing open and knock packages away <br> - Potted cacti <br> - Robot vacuum |
+| **Puzzles** | Pressure plate that must hold a package for two seconds to latch the freight door open |
+| **Design Goal** | - Delivery mats are doormats in front of numbered rooms <br> - Tests precise, low-power kicks, since a strong kick can overshoot the correct door |
+
+[image about the Level 03 layout here: hallway with numbered doors and doormats, housekeeping cart route, swinging doors, cacti, pressure plate, and freight door]
+
+## Level 04 Final Level - Stairwell
+| **Level 04** | **Details** |
+|---|---|
+| **Setting** | The hotel stairwell, with guest room doors on each landing |
+| **Deliveries** | 3 required, 5 available |
+| **Hazards** | - Stairs that make packages bounce unpredictably <br> - Windows on the landings that bounce back a weak hit but shatter from a strong one, sending the package outside where it is lost <br> - Robot vacuum crossing one landing <br> - Housekeeping cart blocking another landing |
+| **Puzzles** | Wall switch on a lower landing that must be hit by bouncing a package down the stairs to unlock the top landing |
+| **Design Goal** | - Combines the hazards and puzzles from earlier levels <br> - Forces the player to choose between careful low-power kicks and risky launches that could go through a window |
+
+[image about the Level 04 layout here: side view of the stairwell with landings, delivery doors on each landing, breakable windows, the robot vacuum and housekeeping cart, and the wall switch]
 
 # Game Objects / Component Diagrams
 # Game Object List
