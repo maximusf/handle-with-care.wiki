@@ -199,7 +199,7 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Comments** | - This will be the UI that displays game controls <br> - Allows the user to change the volume for sounds <br> - Has a back button to return to Main_Menu |
 
 ## Win_Menu
-| ** Win_Menu** | **Game Object** |
+| **Win_Menu** | **Game Object** |
 |---|---|
 | **Group** | - UI |
 | **Required Nodes/Components** | - Control (Root Node) <br> - Button <br> - Label <br> - AudioStreamPlayer|
@@ -207,7 +207,7 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Comments** | - This will be the UI that displays a win screen <br> - Shows the stats of the Player <br> - Has a back button to return to Main_Menu |
 
 ## Lose_Menu
-| ** Lose_Menu** | **Game Object** |
+| **Lose_Menu** | **Game Object** |
 |---|---|
 | **Group** | - UI |
 | **Required Nodes/Components** | - Control (Root Node) <br> - Button <br> - Label <br> - AudioStreamPlayer|
