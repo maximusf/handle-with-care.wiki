@@ -17,7 +17,7 @@ The player can move left, right and jump. The player will have basic movement as
 [image about the movement example here: the courier walking and jumping around the package, with arrows showing left, right, and jump]
 
 ### Player's Kick
-The player will be able to set up a kick next to the package based on the direction they are facing. When the player holds down the kick button the power of the kick will cycle from the weakest to the hardest kick. The player will be able to cancel the kick if they desire a better angle. 
+The player will be able to set up a kick next to the package based on proximity. The player will be able to aim the kick based on mouse position. When the player holds down the kick button the power of the kick will cycle from the weakest to the hardest kick. The player will be able to cancel the kick if they desire a better angle. 
 
 [image about the kick example here: the courier beside the package with the aim arrow pointing toward the cursor, the charge level, and the arc the package travels]
 
