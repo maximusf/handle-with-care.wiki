@@ -84,7 +84,7 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Puzzles** | None |
 | **Design Goal** | - Teaches moving, jumping, aiming, charging, and canceling a kick with short on-screen prompts <br> - Mostly flat ground so the player learns how charge affects distance <br> - Introduces the delivery mat and photo timer at the receiving platform by the hotel doors |
 
-[image about the Level 01 layout here: delivery truck and dolly on the left, flat ground with a curb, entry steps, and a puddle, and the receiving platform delivery mat by the hotel doors on the right]
+<img width="960" alt="Level 01 layout" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/13_level01_layout.png" />
 
 ## Level 02 - Lobby
 | **Level 02** | **Details** |
@@ -95,7 +95,7 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Puzzles** | Wall lever that opens the luggage storage door when a package is kicked into it |
 | **Design Goal** | - Introduces moving hazards and the first puzzle <br> - Delivery mats are at the bell desk and inside the luggage storage room |
 
-[image about the Level 02 layout here: lobby with the dolly at the entrance, wet floor and sign, robot vacuum patrol route, fountain, wall lever, luggage storage door, and bell desk delivery mat]
+<img width="960" alt="Level 02 layout" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/14_level02_layout.png" />
 
 ## Level 03 - Guest Hallway
 | **Level 03** | **Details** |
@@ -106,7 +106,7 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Puzzles** | Pressure plate that must hold a package for two seconds to latch the freight door open |
 | **Design Goal** | - Delivery mats are doormats in front of numbered rooms <br> - Tests precise, low-power kicks, since a strong kick can overshoot the correct door |
 
-[image about the Level 03 layout here: hallway with numbered doors and doormats, housekeeping cart route, swinging doors, cacti, pressure plate, and freight door]
+<img width="960" alt="Level 03 layout" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/15_level03_layout.png" />
 
 ## Level 04 Final Level - Stairwell
 | **Level 04** | **Details** |
@@ -117,7 +117,7 @@ Since every kick wears down the package, each delivery route is designed to take
 | **Puzzles** | Wall switch on a lower landing that must be hit by bouncing a package down the stairs to unlock the top landing |
 | **Design Goal** | - Combines the hazards and puzzles from earlier levels <br> - Forces the player to choose between careful low-power kicks and risky launches that could go through a window |
 
-[image about the Level 04 layout here: side view of the stairwell with landings, delivery doors on each landing, breakable windows, the robot vacuum and housekeeping cart, and the wall switch]
+<img width="960" alt="Level 04 layout" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/16_level04_layout.png" />
 
 # Game Objects / Component Diagrams
 ## Main Menu
@@ -367,7 +367,7 @@ Since every kick wears down the package, each delivery route is designed to take
 | Player Sprite Body | Details |
 |---|---|
 | **Description** | Asset for player body |
-| **Format** | PNG RBGA Sprite Sheet with 256x256 cells |
+| **Format** | PNG RGBA Sprite Sheet with 48x64 cells |
 | **Animated Sequences** | - Jump <br> - Walk <br> - Kick  |
 | **Comments** | The player character will have a separate body from their head. This will make it easier for the player to tell where they are aiming. |
 | **Concept Art** | <img width="384" height="295" alt="player_preview_Body_8x" src="https://github.com/user-attachments/assets/8669e6e5-1657-4df4-9ce6-0d40b052a8ab" /> |
@@ -375,7 +375,7 @@ Since every kick wears down the package, each delivery route is designed to take
 | Player Sprite Head | Details |
 |---|---|
 | **Description** | Asset for player head |
-| **Format** | PNG RBGA Sprite Sheet with 256x256 cells |
+| **Format** | PNG RGBA Sprite Sheet with 48x64 cells |
 | **Animated Sequences** | Eye brows will furrow when the bar hits the max power and relax when low power  |
 | **Comments** | Separate from the player body to follow the direction arrow |
 | **Concept Art** | <img width="270" height="223" alt="player_preview_HEAD8x" src="https://github.com/user-attachments/assets/7d475564-0bbd-4f68-9c7f-9737be773833" /> |
@@ -383,106 +383,106 @@ Since every kick wears down the package, each delivery route is designed to take
 | Package - Full health | Details |
 |---|---|
 | **Description** | Package when it has full health |
-| **Format** | PNG RBGA |
+| **Format** | PNG RGBA |
 | **Comments** | N/A |
 | **Concept Art** | <img width="248" height="256" alt="package_preview_FULL8x" src="https://github.com/user-attachments/assets/ba79a8ce-2f01-4c7c-9b25-d59e866677db" /> |
 
-| Package Medium Health | Details |
+| Package - Damaged | Details |
 |---|---|
-| **Description** | Package when it is slightly damaged |
-| **Format** | PNG RBGA |
+| **Description** | Package after it has taken damage from kicks or hazards |
+| **Format** | PNG RGBA |
 | **Comments** | N/A |
-| **Concept Art** | [image about the Package Medium Health concept art here] |
+| **Concept Art** | <img width="384" alt="Package damaged" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_package_damaged.png" /> |
 
-| Package - Low Health | Details |
+| Package - Destroyed | Details |
 |---|---|
-| **Description** | Package when it is nearly destroyed |
-| **Format** | PNG RBGA |
+| **Description** | Package when its health reaches zero |
+| **Format** | PNG RGBA |
 | **Comments** | N/A |
-| **Concept Art** | [image about the Package - Low Health concept art here] |
+| **Concept Art** | <img width="384" alt="Package destroyed" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_package_destroyed.png" /> |
 
 | Checkmark Sprite | Details |
 |---|---|
 | **Description** | Check mark to go over delivered packages |
-| **Format** | PNG RBGA |
+| **Format** | PNG RGBA |
 | **Comments** | N/A |
-| **Concept Art** | [image about the Checkmark Sprite concept art here] |
+| **Concept Art** | <img width="384" alt="Checkmark sprite" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_checkmark.png" /> |
 
 | X mark spite | Details |
 |---|---|
 | **Description** | X mark to go over destroyed packages |
-| **Format** | PNG RBGA |
+| **Format** | PNG RGBA |
 | **Comments** | N/A |
-| **Concept Art** | [image about the X mark sprite concept art here] |
+| **Concept Art** | <img width="384" alt="X mark sprite" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_xmark.png" /> |
 
 | Ground - Grassy | Details |
 |---|---|
 | **Description** | Sprite for ground consisting of grass and dirt.  |
-| **Format** | PNG RBGA |
+| **Format** | PNG RGBA |
 | **Comments** | N/A |
-| **Concept Art** | [image about the Ground - Grassy concept art here] |
+| **Concept Art** | <img width="384" alt="Grassy ground tile" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_ground_grassy.png" /> |
 
 | Ground - Interior flooring | Details |
 |---|---|
 | **Description** | Sprite for an interior ground. Tile flooring |
-| **Format** | PNG RBGA |
+| **Format** | PNG RGBA |
 | **Comments** | N/A |
-| **Concept Art** | [image about the Ground - Interior flooring concept art here] |
+| **Concept Art** | <img width="384" alt="Interior flooring tile" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_ground_interior.png" /> |
 
 | Concrete Wall | Details |
 |---|---|
 | **Description** | Walls for a building made of concrete. |
-| **Format** | PNG RBGA |
+| **Format** | PNG RGBA |
 | **Comments** | N/A |
-| **Concept Art** | [image about the Concrete Wall concept art here] |
+| **Concept Art** | <img width="384" alt="Concrete wall tile" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_concrete_wall.png" /> |
 
 | Roof | Details |
 |---|---|
 | **Description** | Roof for a building with black tiles. |
-| **Format** | PNG RBGA |
+| **Format** | PNG RGBA |
 | **Comments** | N/A |
-| **Concept Art** | [image about the Roof concept art here] |
+| **Concept Art** | <img width="384" alt="Roof tile" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_roof.png" /> |
 
 | Level Main BG | Details |
 |---|---|
 | **Description** | Background seen behind the player.  |
-| **Format** | PNG RBGA |
+| **Format** | PNG RGBA |
 | **Comments** | The main background for levels. This sprite will at least be 1920x1080 and extended to better fit levels. In the future might be modified to be themed. |
-| **Concept Art** | [image about the Level Main BG concept art here] |
+| **Concept Art** | <img width="384" alt="Level main background" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_level_bg.png" /> |
 
 | Spikes | Details |
 |---|---|
 | **Description** | Spikes hazard. |
-| **Format** | PNG RBGA |
+| **Format** | PNG RGBA |
 | **Comments** | The spikes will attach to walls or floors. |
-| **Concept Art** | [image about the Spikes concept art here] |
+| **Concept Art** | <img width="384" alt="Spikes hazard" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_spikes.png" /> |
 
 | Puddle Sprite | Details |
 |---|---|
 | **Description** | Puddle Hazard |
-| **Format** | PNG RBGA Sprite Sheet with 256x256 cells |
+| **Format** | PNG RGBA Sprite Sheet with 48x12 cells |
 | **Animated Sequences** | Swirling |
 | **Comments** | N/A|
-| **Concept Art** | [image about the Puddle Sprite concept art here] |
+| **Concept Art** | <img width="384" alt="Puddle animation" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_puddle.gif" /> |
 
 | Main Menu BG | Details |
 |---|---|
 | **Description** | Background for main menu |
-| **Format** | PNG RBGA |
+| **Format** | PNG RGBA |
 | **Comments** | Required to be at least 1920x1080. |
-| **Concept Art** | [image about the Main Menu BG concept art here] |
+| **Concept Art** | <img width="384" alt="Main menu background" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_main_menu_bg.png" /> |
 
 | Settings Menu BG | Details |
 |---|---|
 | **Description** | Background for settings menu |
-| **Format** | PNG RBGA |
+| **Format** | PNG RGBA |
 | **Comments** | Required to be at least 1920x1080. |
-| **Concept Art** | [image about the Settings Menu BG concept art here] |
+| **Concept Art** | <img width="384" alt="Settings menu background" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_settings_bg.png" /> |
 
 | Win Overlay | Details |
 |---|---|
 | **Description** | Will appear on the player's screen when they win. |
-| **Format** | PNG RBGA Sprite Sheet with 256x256 cells |
+| **Format** | PNG RGBA Sprite Sheet with 256x256 cells |
 | **Animated Sequences** | Confetti |
 | **Comments** | Animation not necessary but would be nice. It will be similar to happy wheels "victory" screen. |
 | **Concept Art** | <img width="600" height="304" alt="image" src="https://github.com/user-attachments/assets/2924903b-3417-4da9-866e-18dc3745ee97" /> |
@@ -490,15 +490,15 @@ Since every kick wears down the package, each delivery route is designed to take
 | Lose Overlay | Details |
 |---|---|
 | **Description** | Will appear on the player's screen when they lose. |
-| **Format** | PNG RBGA |
+| **Format** | PNG RGBA |
 | **Comments** | N/A |
-| **Concept Art** | [image about the Lose Overlay concept art here] |
+| **Concept Art** | <img width="384" alt="Lose overlay" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_lose_overlay.png" /> |
 
 
 | Lever | Details |
 |---|---|
 | **Description** | A lever that will be flipped to activate something. |
-| **Format** | PNG RBGA Sprite Sheet with 256x256 cells |
+| **Format** | PNG RGBA Sprite Sheet with 256x256 cells |
 | **Animated Sequences** | - Flip on <br> - Flip off |
 | **Comments** | N/A |
 | **Concept Art** | |
@@ -506,7 +506,7 @@ Since every kick wears down the package, each delivery route is designed to take
 | Pressure Plate | Details |
 |---|---|
 | **Description** | A pressure plate on a surface that can be activated. |
-| **Format** | PNG RBGA Sprite Sheet with 256x256 cells |
+| **Format** | PNG RGBA Sprite Sheet with 256x256 cells |
 | **Animated Sequences** | - Unpressed <br> - Pressed |
 | **Comments** | N/A |
 | **Concept Art** | |
@@ -514,7 +514,7 @@ Since every kick wears down the package, each delivery route is designed to take
 | Power Arrow | Details |
 |---|---|
 | **Description** | Arrow that shows the direction of a kick. |
-| **Format** | PNG RBGA Sprite Sheet with 256x256 cells |
+| **Format** | PNG RGBA Sprite Sheet with 256x256 cells |
 | **Animated Sequences** | Goes from low power to full power  |
 | **Comments** | Will start off green and transition to red. |
 | **Concept Art** | |
