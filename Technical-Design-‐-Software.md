@@ -125,7 +125,7 @@ Since every kick wears down the package, each delivery route is designed to take
 <img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/1c4120e6-26ab-455b-aa47-a2038362a742" />
 
 ## Levels 01-04
-[image about the Level 01-04 game object / component diagram here: Level_Manager, the level, Player, Package, Delivery_Zone, Hazard, User_Interface, and their nodes]
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/993bafa1-3c3b-4ddf-9e20-161bddfe9d81" />
 
 ## Win / Lose / Settings Menus
 <img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/2b7c8cd4-b438-470c-8522-8af678b79df4" />
