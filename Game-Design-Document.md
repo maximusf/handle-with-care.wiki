@@ -37,10 +37,37 @@ The player must efficiently kick the package until the delivery is completed whi
 
 ## Menus and Interfaces
 
+### HUD
+The HUD, or Heads Up Display, shows the information the player needs during a stage while keeping the center of the screen clear for kicking. The top-left corner lists the stage objectives, such as "Deliver packages 1/3," along with any optional sub-objectives. The bottom-left corner shows one icon for every package in the stage. The active package has a white outline, delivered packages receive a green checkmark, and destroyed or lost packages receive a red X. This lets the player see at a glance whether they still have enough packages left to finish the level.
 
-### [to be determined...]
+The kick direction and power only appear beside the character while the player is aiming. When the player holds the left mouse button near the package, an arrow points toward the cursor and charges the longer the button is held, and a right click cancels the kick. When a package rests inside a delivery zone, a five-second confirmation timer appears directly above it. The condition of each package is shown on the package sprite itself as intact, damaged, or destroyed instead of on a health bar.
 
+[image about the HUD concept here: courier aiming the charged kick arrow at a package, objectives in the top-left, package icons with a white outline, checkmark, and X in the bottom-left, and the five-second timer above a delivery zone]
+
+### Main Menu
+The main menu will feature the title of the game, "Handle With Care," and buttons to start the game, open the settings, or exit the game. The background will be a text-free version of the hotel hallway capsule art, and the main theme will play in the background.
+
+[image about the Main Menu concept here: game title with Start, Settings, and Exit buttons over the hotel hallway background]
+
+### Settings
+The settings menu will allow the player to adjust the music and sound effect volume with sliders. It will also list the game controls and the credits for the development team. The controls are A and D to move, Space to jump, holding the left mouse button near a package to aim and charge a kick, releasing the left mouse button to kick, pressing the right mouse button to cancel a kick, and pressing R to restart the level. A back button will return the player to the main menu.
+
+[image about the Settings menu concept here: music and SFX volume sliders, the controls list, team credits, and a Back button]
+
+### Win / Lose Screen
+When every delivery zone in the final level has been completed, the player will see a "Successful Delivery" screen. If every package in a level is destroyed, the player loses and will instead see a "Failed Delivery" screen. Both screens will show the statistics of the run, including the number of packages delivered and the number of packages destroyed or lost. The win screen will play a confetti overlay and the win chime, while the lose screen will play the lose sound. Both screens will have a back button that returns the player to the main menu.
+
+[image about the Win and Lose screen concepts here: "Successful Delivery" and "Failed Delivery" screens side by side with packages delivered, packages destroyed or lost, and a Back button]
 
 ## Characters and Story
+### The Courier
+The player controls an underpaid delivery driver for <em>Not Amazon</em>. The courier looks like a dopey teenager, with a red hoodie, a brown backwards cap, wide blue eyes, and a grin shaped like a square bracket. While the player aims a kick, the courier's head follows the cursor so the player can always tell where the next kick is headed. The courier is not a villain and never harms anyone. They have simply stopped caring about doing the job the proper way, and they would rather turn every delivery into a game.
 
+[image about the Courier character concept art here: the player sprite with the red hoodie, brown backwards cap, wide blue eyes, and square bracket grin]
+
+### Hotel Guests
+The guests waiting on their packages are not enemies and will never chase or attack the player. They exist for comedy, watching from their doors as their packages bounce down the hallway and reacting to the condition of the box once it finally arrives.
+
+### Story
+The courier has been assigned a route at a large hotel full of guests waiting on their orders. At the start of each area, the courier carefully wheels the packages in on a dolly, sets them down, and then kicks every single one of them to its destination. Every kick wears the box down a little more, so the courier has to get each package to its door before it falls apart. As one guest puts it, "You were carrying them perfectly fine five seconds ago." Once a package settles on its delivery mat, the courier snaps a proof of delivery photo, no matter how battered the box looks. The shift takes the courier from the loading area outside the hotel, through the lobby and the guest hallways, and up the stairwell.
 
