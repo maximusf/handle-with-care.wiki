@@ -1,6 +1,6 @@
 # Overview
 
-Handle with care is 2D side-scrolling golf-like game. You are a delivery guy for <em>Not Amazon</em> and you pride yourself in doing as little as possible in your delivery job. They definitely do not pay you enough to care anymore. Recently you came up with a new challenge for yourself: kick the packages until the delivery is completed. Though you must kick the package as little as possible, so you don’t get a bad review or do too much for the mega corporation! The game will play similar to Terraria's golf mini-game and Cursed To Golf. 
+Handle with care is a 2D side-scrolling golf-like game. You are a delivery guy for <em>Not Amazon</em> and you pride yourself in doing as little as possible in your delivery job. They definitely do not pay you enough to care anymore. Recently you came up with a new challenge for yourself: kick the packages until the delivery is completed. Though you must kick the package as little as possible, so you don’t get a bad review or do too much for the mega corporation! The game will play similar to Terraria's golf mini-game and Cursed To Golf. 
 
 <img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/720823c6-9b42-40fc-8578-301723f8b914" />
 
