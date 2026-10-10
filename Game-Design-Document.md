@@ -1,6 +1,6 @@
 # Overview
 
-Handle with care is a 2D side-scrolling golf-like game. You are a delivery guy for <em>Not Amazon</em> and you pride yourself in doing as little as possible in your delivery job. They definitely do not pay you enough to care anymore. Recently you came up with a new challenge for yourself: kick the packages until the delivery is completed. Though you must kick the package as little as possible, so you don’t get a bad review or do too much for the mega corporation! The game will play similar to Terraria's golf mini-game and Cursed To Golf. 
+Handle with care is a 2D side-scrolling golf-like game. You are a delivery guy for <em>YEET</em> and you pride yourself in doing as little as possible in your delivery job. They definitely do not pay you enough to care anymore. Recently you came up with a new challenge for yourself: kick the packages until the delivery is completed. Though you must kick the package as little as possible, so you don’t get a bad review or do too much for the mega corporation! The game will play similar to Terraria's golf mini-game and Cursed To Golf. 
 
 <img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/720823c6-9b42-40fc-8578-301723f8b914" />
 
@@ -37,7 +37,7 @@ The player must avoid kicking the packages into hazards to deliver them "safely"
 <img width="960" alt="Hazards concept art" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/05_hazards.png" />
 
 ### Delivery Truck and Dolly
-The courier's shift begins at the Not Amazon delivery truck parked in the loading area outside the hotel. The courier loads the packages onto a dolly and wheels it into each area of the hotel. At the start of every level, the dolly sits by the entrance and holds that level's package supply, which is always one more package than the number of deliveries required. The dolly releases one package at a time, and when a package is destroyed or lost, the next one comes off the dolly at a penalty to the delivery performance. Once every delivery in the level is complete, the player pushes the dolly through the exit to reach the next area. While pushing the dolly, the player cannot jump or kick.
+The courier's shift begins at the YEET delivery truck parked in the loading area outside the hotel. The courier loads the packages onto a dolly and wheels it into each area of the hotel. At the start of every level, the dolly sits by the entrance and holds that level's package supply, which is always one more package than the number of deliveries required. The dolly releases one package at a time, and when a package is destroyed or lost, the next one comes off the dolly at a penalty to the delivery performance. Once every delivery in the level is complete, the player pushes the dolly through the exit to reach the next area. While pushing the dolly, the player cannot jump or kick.
 
 <img width="960" alt="Delivery truck and dolly" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/06_truck_dolly.png" />
 
@@ -81,7 +81,7 @@ When every delivery zone in the final level has been completed, the player will 
 
 ## Characters and Story
 ### The Courier
-The player controls an underpaid delivery driver for <em>Not Amazon</em>. The courier looks like a dopey teenager, with a red hoodie, a brown backwards cap, wide blue eyes, and a grin shaped like a square bracket. While the player aims a kick, the courier's head follows the cursor so the player can always tell where the next kick is headed. The courier is not a villain and never harms anyone. They have simply stopped caring about doing the job the proper way, and they would rather turn every delivery into a game.
+The player controls an underpaid delivery driver for <em>YEET</em>. The courier looks like a dopey teenager, with a red hoodie, a brown backwards cap, wide blue eyes, and a grin shaped like a square bracket. While the player aims a kick, the courier's head follows the cursor so the player can always tell where the next kick is headed. The courier is not a villain and never harms anyone. They have simply stopped caring about doing the job the proper way, and they would rather turn every delivery into a game.
 
 <img width="960" alt="The Courier concept art" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/12_courier.png" />
 
