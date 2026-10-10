@@ -482,10 +482,10 @@ Since every kick wears down the package, each delivery route is designed to take
 | Win Overlay | Details |
 |---|---|
 | **Description** | Will appear on the player's screen when they win. |
-| **Format** | PNG RGBA Sprite Sheet with 256x256 cells |
-| **Animated Sequences** | Confetti |
+| **Format** | PNG RGBA Sprite Sheet with 240x135 cells |
+| **Animated Sequences** | Confetti, 8 frames |
 | **Comments** | Animation not necessary but would be nice. It will be similar to happy wheels "victory" screen. |
-| **Concept Art** | <img width="600" height="304" alt="image" src="https://github.com/user-attachments/assets/2924903b-3417-4da9-866e-18dc3745ee97" /> |
+| **Concept Art** | <img width="384" alt="Win overlay" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_win_overlay.png" /> |
 
 | Lose Overlay | Details |
 |---|---|
@@ -498,26 +498,134 @@ Since every kick wears down the package, each delivery route is designed to take
 | Lever | Details |
 |---|---|
 | **Description** | A lever that will be flipped to activate something. |
-| **Format** | PNG RGBA Sprite Sheet with 256x256 cells |
-| **Animated Sequences** | - Flip on <br> - Flip off |
+| **Format** | PNG RGBA Sprite Sheet with 32x32 cells |
+| **Animated Sequences** | - Off <br> - Mid <br> - On |
 | **Comments** | N/A |
-| **Concept Art** | |
+| **Concept Art** | <img width="384" alt="Lever" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_lever.png" /> |
 
 | Pressure Plate | Details |
 |---|---|
 | **Description** | A pressure plate on a surface that can be activated. |
-| **Format** | PNG RGBA Sprite Sheet with 256x256 cells |
-| **Animated Sequences** | - Unpressed <br> - Pressed |
+| **Format** | PNG RGBA Sprite Sheet with 32x16 cells |
+| **Animated Sequences** | - Up <br> - Down |
 | **Comments** | N/A |
-| **Concept Art** | |
+| **Concept Art** | <img width="384" alt="Pressure plate" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_pressure_plate.png" /> |
+
+| Wall Switch | Details |
+|---|---|
+| **Description** | A wall mounted switch, an alternative to the lever. |
+| **Format** | PNG RGBA Sprite Sheet with 32x32 cells |
+| **Animated Sequences** | - Off <br> - On |
+| **Comments** | N/A |
+| **Concept Art** | <img width="384" alt="Wall switch" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_wall_switch.png" /> |
 
 | Power Arrow | Details |
 |---|---|
 | **Description** | Arrow that shows the direction of a kick. |
-| **Format** | PNG RGBA Sprite Sheet with 256x256 cells |
-| **Animated Sequences** | Goes from low power to full power  |
+| **Format** | PNG RGBA Sprite Sheet with 64x16 cells |
+| **Animated Sequences** | Six charge steps from low power to full power |
 | **Comments** | Will start off green and transition to red. |
-| **Concept Art** | |
+| **Concept Art** | <img width="576" alt="Power arrow" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_power_arrow.png" /> |
+
+| Effects | Details |
+|---|---|
+| **Description** | Feedback effects: kick impact, cardboard debris, dust puff, puddle splash, guest reaction bubbles, camera flash and photo timer. |
+| **Format** | PNG RGBA Sprite Sheets. Kick impact and debris 32x32 cells, dust puff 32x16, puddle splash 48x32, reaction bubbles 16x16, camera flash 32x32, photo timer 32x24 |
+| **Animated Sequences** | - Kick impact hit <br> - Debris burst <br> - Dust puff <br> - Puddle splash <br> - Camera flash <br> - Photo timer countdown |
+| **Comments** | Reaction bubbles are one frame each: exclamation mark, question mark, heart and anger mark. |
+| **Concept Art** | <img width="640" alt="Effects" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_fx.png" /> |
+
+| Laser | Details |
+|---|---|
+| **Description** | Security tripwire laser hazard made of an emitter, a beam and a receiver. |
+| **Format** | PNG RGBA Sprite Sheets. Emitter and receiver 16x16 cells, beam 32x16 cells, impact 32x32 cells, warning sign 16x16 |
+| **Animated Sequences** | - Emitter off, warming, on <br> - Beam on, powering down <br> - Receiver off, on, tripped <br> - Impact burst |
+| **Comments** | The beam cell tiles horizontally so the laser can be any length. |
+| **Concept Art** | <img width="640" alt="Laser" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_laser.png" /> |
+
+| Hotel Tileset | Details |
+|---|---|
+| **Description** | Tiles for the hotel interior and exterior, plus doors, windows, delivery mats and wall decor. |
+| **Format** | PNG RGBA tile sheet, 256x224 with 32x32 tiles |
+| **Comments** | Doors are 2x3 tiles, windows are 2x2 tiles and delivery mats are 2x1 tiles. |
+| **Concept Art** | <img width="624" alt="Hotel tileset" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_hotel_tileset.png" /> |
+
+| Delivery Truck | Details |
+|---|---|
+| **Description** | The YEET step van parked in the loading area. |
+| **Format** | PNG RGBA, 192x96 |
+| **Comments** | White van with the YEET wordmark. |
+| **Concept Art** | <img width="480" alt="YEET delivery truck" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_delivery_truck.png" /> |
+
+| Dolly | Details |
+|---|---|
+| **Description** | Hand truck that holds each level's package supply. |
+| **Format** | PNG RGBA Sprite Sheet with 40x64 cells |
+| **Animated Sequences** | - Idle <br> - Roll |
+| **Comments** | N/A |
+| **Concept Art** | <img width="384" alt="Dolly" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_dolly.png" /> |
+
+| Package Variants | Details |
+|---|---|
+| **Description** | Alternative looks for the basic package: flap box, YEET box, cereal box and pizza box. |
+| **Format** | PNG RGBA Sprite Sheets with 32x32 cells |
+| **Animated Sequences** | - Intact <br> - Damaged <br> - Destroyed |
+| **Comments** | The cereal and pizza boxes are everyday boxes that a sender reused as a parcel, so they carry a shipping label. |
+| **Concept Art** | <img width="640" alt="Package variants" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_package_variants.png" /> |
+
+| Package Types | Details |
+|---|---|
+| **Description** | Gimmick packages: small, long, mailer, fragile, large, heavy, bouncy, cold, balloon, explosive and animal. |
+| **Format** | PNG RGBA Sprite Sheets. Cell size depends on the type |
+| **Animated Sequences** | Three to six damage stages per type |
+| **Comments** | Stretch goal. These are drawn but not required for the four planned levels. |
+| **Concept Art** | <img width="800" alt="Package types" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_package_types.png" /> |
+
+| Hotel Guests | Details |
+|---|---|
+| **Description** | Thirteen guests who wait at their doors and react to the delivery. |
+| **Format** | PNG RGBA Sprite Sheets with 48x64 cells |
+| **Animated Sequences** | - Idle <br> - Blink <br> - Happy <br> - Laughing <br> - Shocked <br> - Angry <br> - Confused <br> - Sad |
+| **Comments** | One frame per expression. |
+| **Concept Art** | <img width="800" alt="Hotel guests" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_guests.png" /> <br> <img width="800" alt="Guest expressions" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_guest_expressions.png" /> |
+
+| Hotel Props | Details |
+|---|---|
+| **Description** | Decoration and level props such as the fountain, robot vacuum, housekeeping cart, front desk and elevator. |
+| **Format** | PNG RGBA. Animated props are Sprite Sheets |
+| **Animated Sequences** | - Fountain flow <br> - Robot vacuum patrol, bump, stuck <br> - Housekeeping cart roll <br> - Luggage door and elevator closed, half, open |
+| **Comments** | 52 props in total. Several props come in more than one design for variety. |
+| **Concept Art** | <img width="800" alt="Hotel props 1" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_props_1.png" /> <br> <img width="800" alt="Hotel props 2" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_props_2.png" /> |
+
+| UI Kit | Details |
+|---|---|
+| **Description** | Cardboard themed buttons, panels, sliders, checkbox, key cap and mouse icons for the menus. |
+| **Format** | PNG RGBA. Buttons and panels are nine-patch |
+| **Animated Sequences** | Button normal, hover, pressed, disabled |
+| **Comments** | N/A |
+| **Concept Art** | <img width="800" alt="UI kit" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_ui_kit.png" /> |
+
+| HUD and Result Screen Sprites | Details |
+|---|---|
+| **Description** | Panels, ribbons, stars, stat icons and package slots used by the HUD, the win screen and the lose screen. |
+| **Format** | PNG RGBA. Panels are nine-patch |
+| **Animated Sequences** | N/A |
+| **Comments** | N/A |
+| **Concept Art** | <img width="800" alt="HUD and result screen sprites" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_screen_sprites.png" /> |
+
+| Title Logo | Details |
+|---|---|
+| **Description** | Handle With Care logo for the main menu. |
+| **Format** | PNG RGBA, 135x59 |
+| **Comments** | N/A |
+| **Concept Art** | <img width="384" alt="Title logo" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_title_logo.png" /> |
+
+| Game Icon | Details |
+|---|---|
+| **Description** | Icon for the executable and window. |
+| **Format** | PNG RGBA, 64x64 and 256x256 |
+| **Comments** | N/A |
+| **Concept Art** | <img width="128" alt="Game icon" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/art_game_icon.png" /> |
 
 | Provided Font | Details |
 |---|---|
