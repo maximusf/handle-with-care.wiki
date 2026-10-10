@@ -81,7 +81,7 @@ When every delivery zone in the final level has been completed, the player will 
 
 ## Characters and Story
 ### The Courier
-The player controls an underpaid delivery driver for <em>YEET</em>. The courier looks like a dopey teenager, with a red hoodie, a brown backwards cap, wide blue eyes, and a grin shaped like a square bracket. While the player aims a kick, the courier's head follows the cursor so the player can always tell where the next kick is headed. The courier is not a villain and never harms anyone. They have simply stopped caring about doing the job the proper way, and they would rather turn every delivery into a game.
+The player controls an underpaid delivery driver for <em>YEET</em>. While the player aims a kick, the courier's head follows the cursor so the player can always tell where the next kick is headed. The courier is not a villain and never harms anyone. They have simply stopped caring about doing the job the proper way, and they would rather turn every delivery into a game.
 
 <img width="960" alt="The Courier concept art" src="https://raw.githubusercontent.com/wiki/maximusf/handle-with-care/images/12_courier.png" />
 
